@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:13:30.032Z",
+  "updatedAt": "2026-11-29T12:18:34.461Z",
   "source": "Wirawan",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -1596,17 +1596,17 @@
             "jenis": "D",
             "plan": "19:10",
             "doff": "19:10",
-            "start": "19:30",
+            "start": "18:40",
             "code": "D",
             "std": "13.5",
-            "dt_mc": "20",
-            "dt_proc": "20",
-            "loss": "-6.5",
-            "pct_loss": "-1.4%",
+            "dt_mc": "1410",
+            "dt_proc": "1410",
+            "loss": "-1396.5",
+            "pct_loss": "-290.9%",
             "overlap": "80",
             "ket": "",
             "status": "Plan",
-            "eff": "-48.6%"
+            "eff": "-10379.7%"
           },
           {
             "key": "20261128-AS-DT 5-PLAN",
@@ -1669,7 +1669,7 @@
             "dt_proc": "40",
             "loss": "-4.2",
             "pct_loss": "-0.9%",
-            "overlap": "280",
+            "overlap": "230",
             "ket": "",
             "status": "Plan",
             "eff": "-11.8%"
