@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T17:53:43.293Z",
+  "updatedAt": "2026-11-29T17:58:42.775Z",
   "source": "Wahyu S",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -30,6 +30,28 @@
       },
       "NS": {
         "cm3": [
+          {
+            "key": "20261201-NS-Heli 6-L-2200",
+            "date": "11/30/2026",
+            "shift": "NS",
+            "cluster": "CM3",
+            "group": "Alidra Heli",
+            "mc": "Heli 6",
+            "jenis": "UNP",
+            "plan": "",
+            "doff": "22:00",
+            "start": "00:50",
+            "code": "L",
+            "std": "17.8",
+            "dt_mc": "-1270",
+            "dt_proc": "",
+            "loss": "",
+            "pct_loss": "",
+            "overlap": "80",
+            "ket": "",
+            "status": "0",
+            "eff": ""
+          },
           {
             "key": "20261130-NS-DT 12-PLAN",
             "date": "11/30/2026",
@@ -9830,6 +9852,28 @@
     "NS": {
       "cm3": [
         {
+          "key": "20261201-NS-Heli 6-L-2200",
+          "date": "11/30/2026",
+          "shift": "NS",
+          "cluster": "CM3",
+          "group": "Alidra Heli",
+          "mc": "Heli 6",
+          "jenis": "UNP",
+          "plan": "",
+          "doff": "22:00",
+          "start": "00:50",
+          "code": "L",
+          "std": "17.8",
+          "dt_mc": "-1270",
+          "dt_proc": "",
+          "loss": "",
+          "pct_loss": "",
+          "overlap": "80",
+          "ket": "",
+          "status": "0",
+          "eff": ""
+        },
+        {
           "key": "20261130-NS-DT 12-PLAN",
           "date": "11/30/2026",
           "shift": "NS",
@@ -10275,6 +10319,28 @@
     }
   },
   "rows": [
+    {
+      "key": "20261201-NS-Heli 6-L-2200",
+      "date": "11/30/2026",
+      "shift": "NS",
+      "cluster": "CM3",
+      "group": "Alidra Heli",
+      "mc": "Heli 6",
+      "jenis": "UNP",
+      "plan": "",
+      "doff": "22:00",
+      "start": "00:50",
+      "code": "L",
+      "std": "17.8",
+      "dt_mc": "-1270",
+      "dt_proc": "",
+      "loss": "",
+      "pct_loss": "",
+      "overlap": "80",
+      "ket": "",
+      "status": "0",
+      "eff": ""
+    },
     {
       "key": "20261130-NS-DT 12-PLAN",
       "date": "11/30/2026",
