@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:18:34.461Z",
+  "updatedAt": "2026-11-29T12:23:37.768Z",
   "source": "Wirawan",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -22,7 +22,30 @@
     "2026-11-29": {
       "MS": {
         "cm3": [],
-        "cm6": []
+        "cm6": [
+          {
+            "key": "20261129-MS-DT 2-PLAN",
+            "date": "11/29/2026",
+            "shift": "MS",
+            "cluster": "CM6",
+            "group": "TBR DT",
+            "mc": "DT 2",
+            "jenis": "GF",
+            "plan": "06:00",
+            "doff": "06:00",
+            "start": "18:55",
+            "code": "L",
+            "std": "82.7",
+            "dt_mc": "775",
+            "dt_proc": "",
+            "loss": "",
+            "pct_loss": "",
+            "overlap": "",
+            "ket": "",
+            "status": "Plan",
+            "eff": ""
+          }
+        ]
       },
       "AS": {
         "cm3": [],
@@ -385,6 +408,28 @@
             "eff": ""
           },
           {
+            "key": "20261129-NS-DT 2-PLAN",
+            "date": "11/29/2026",
+            "shift": "NS",
+            "cluster": "CM6",
+            "group": "TBR DT",
+            "mc": "DT 2",
+            "jenis": "GF",
+            "plan": "01:50",
+            "doff": "01:50",
+            "start": "06:00",
+            "code": "L",
+            "std": "82.7",
+            "dt_mc": "250",
+            "dt_proc": "",
+            "loss": "",
+            "pct_loss": "",
+            "overlap": "",
+            "ket": "",
+            "status": "Plan",
+            "eff": ""
+          },
+          {
             "key": "20261129-NS-DT 7-PLAN",
             "date": "11/29/2026",
             "shift": "NS",
@@ -427,28 +472,6 @@
             "ket": "",
             "status": "Plan",
             "eff": "-197.3%"
-          },
-          {
-            "key": "20261129-NS-DT 2-PLAN",
-            "date": "11/29/2026",
-            "shift": "NS",
-            "cluster": "CM6",
-            "group": "TBR DT",
-            "mc": "DT 2",
-            "jenis": "GF",
-            "plan": "01:50",
-            "doff": "01:50",
-            "start": "",
-            "code": "GF",
-            "std": "82.7",
-            "dt_mc": "1330",
-            "dt_proc": "1330",
-            "loss": "-1247.3",
-            "pct_loss": "-259.8%",
-            "overlap": "",
-            "ket": "",
-            "status": "Plan",
-            "eff": "-1507.7%"
           },
           {
             "key": "20261129-NS-DT 4-PLAN",
@@ -10482,7 +10505,30 @@
   "shifts": {
     "MS": {
       "cm3": [],
-      "cm6": []
+      "cm6": [
+        {
+          "key": "20261129-MS-DT 2-PLAN",
+          "date": "11/29/2026",
+          "shift": "MS",
+          "cluster": "CM6",
+          "group": "TBR DT",
+          "mc": "DT 2",
+          "jenis": "GF",
+          "plan": "06:00",
+          "doff": "06:00",
+          "start": "18:55",
+          "code": "L",
+          "std": "82.7",
+          "dt_mc": "775",
+          "dt_proc": "",
+          "loss": "",
+          "pct_loss": "",
+          "overlap": "",
+          "ket": "",
+          "status": "Plan",
+          "eff": ""
+        }
+      ]
     },
     "AS": {
       "cm3": [],
@@ -10845,6 +10891,28 @@
           "eff": ""
         },
         {
+          "key": "20261129-NS-DT 2-PLAN",
+          "date": "11/29/2026",
+          "shift": "NS",
+          "cluster": "CM6",
+          "group": "TBR DT",
+          "mc": "DT 2",
+          "jenis": "GF",
+          "plan": "01:50",
+          "doff": "01:50",
+          "start": "06:00",
+          "code": "L",
+          "std": "82.7",
+          "dt_mc": "250",
+          "dt_proc": "",
+          "loss": "",
+          "pct_loss": "",
+          "overlap": "",
+          "ket": "",
+          "status": "Plan",
+          "eff": ""
+        },
+        {
           "key": "20261129-NS-DT 7-PLAN",
           "date": "11/29/2026",
           "shift": "NS",
@@ -10887,28 +10955,6 @@
           "ket": "",
           "status": "Plan",
           "eff": "-197.3%"
-        },
-        {
-          "key": "20261129-NS-DT 2-PLAN",
-          "date": "11/29/2026",
-          "shift": "NS",
-          "cluster": "CM6",
-          "group": "TBR DT",
-          "mc": "DT 2",
-          "jenis": "GF",
-          "plan": "01:50",
-          "doff": "01:50",
-          "start": "",
-          "code": "GF",
-          "std": "82.7",
-          "dt_mc": "1330",
-          "dt_proc": "1330",
-          "loss": "-1247.3",
-          "pct_loss": "-259.8%",
-          "overlap": "",
-          "ket": "",
-          "status": "Plan",
-          "eff": "-1507.7%"
         },
         {
           "key": "20261129-NS-DT 4-PLAN",
@@ -11068,6 +11114,28 @@
     }
   },
   "rows": [
+    {
+      "key": "20261129-MS-DT 2-PLAN",
+      "date": "11/29/2026",
+      "shift": "MS",
+      "cluster": "CM6",
+      "group": "TBR DT",
+      "mc": "DT 2",
+      "jenis": "GF",
+      "plan": "06:00",
+      "doff": "06:00",
+      "start": "18:55",
+      "code": "L",
+      "std": "82.7",
+      "dt_mc": "775",
+      "dt_proc": "",
+      "loss": "",
+      "pct_loss": "",
+      "overlap": "",
+      "ket": "",
+      "status": "Plan",
+      "eff": ""
+    },
     {
       "key": "20261129-NS-Heli 7-PLAN",
       "date": "11/29/2026",
@@ -11421,6 +11489,28 @@
       "eff": ""
     },
     {
+      "key": "20261129-NS-DT 2-PLAN",
+      "date": "11/29/2026",
+      "shift": "NS",
+      "cluster": "CM6",
+      "group": "TBR DT",
+      "mc": "DT 2",
+      "jenis": "GF",
+      "plan": "01:50",
+      "doff": "01:50",
+      "start": "06:00",
+      "code": "L",
+      "std": "82.7",
+      "dt_mc": "250",
+      "dt_proc": "",
+      "loss": "",
+      "pct_loss": "",
+      "overlap": "",
+      "ket": "",
+      "status": "Plan",
+      "eff": ""
+    },
+    {
       "key": "20261129-NS-DT 7-PLAN",
       "date": "11/29/2026",
       "shift": "NS",
@@ -11463,28 +11553,6 @@
       "ket": "",
       "status": "Plan",
       "eff": "-197.3%"
-    },
-    {
-      "key": "20261129-NS-DT 2-PLAN",
-      "date": "11/29/2026",
-      "shift": "NS",
-      "cluster": "CM6",
-      "group": "TBR DT",
-      "mc": "DT 2",
-      "jenis": "GF",
-      "plan": "01:50",
-      "doff": "01:50",
-      "start": "",
-      "code": "GF",
-      "std": "82.7",
-      "dt_mc": "1330",
-      "dt_proc": "1330",
-      "loss": "-1247.3",
-      "pct_loss": "-259.8%",
-      "overlap": "",
-      "ket": "",
-      "status": "Plan",
-      "eff": "-1507.7%"
     },
     {
       "key": "20261129-NS-DT 4-PLAN",
