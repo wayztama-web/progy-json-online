@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:35:18.241Z",
+  "updatedAt": "2026-11-30T23:45:14.258Z",
   "source": "Hizriyan",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -487,6 +487,28 @@
             "eff": ""
           },
           {
+            "key": "20261201-MS-L 14-PLAN",
+            "date": "12/1/2026",
+            "shift": "MS",
+            "cluster": "CM6",
+            "group": "TBR L",
+            "mc": "L 14",
+            "jenis": "GF",
+            "plan": "07:00",
+            "doff": "",
+            "start": "",
+            "code": "",
+            "std": "35.8",
+            "dt_mc": "",
+            "dt_proc": "",
+            "loss": "35.8",
+            "pct_loss": "7.5%",
+            "overlap": "",
+            "ket": "",
+            "status": "Plan",
+            "eff": "100.0%"
+          },
+          {
             "key": "20261201-MS-L 11-PLAN",
             "date": "12/1/2026",
             "shift": "MS",
@@ -523,12 +545,12 @@
             "std": "35.8",
             "dt_mc": "",
             "dt_proc": "",
-            "loss": "35.8",
-            "pct_loss": "7.5%",
+            "loss": "",
+            "pct_loss": "",
             "overlap": "",
             "ket": "",
             "status": "Plan",
-            "eff": "100.0%"
+            "eff": "0.0%"
           },
           {
             "key": "20261201-MS-L 5-PLAN",
@@ -11278,6 +11300,28 @@
           "eff": ""
         },
         {
+          "key": "20261201-MS-L 14-PLAN",
+          "date": "12/1/2026",
+          "shift": "MS",
+          "cluster": "CM6",
+          "group": "TBR L",
+          "mc": "L 14",
+          "jenis": "GF",
+          "plan": "07:00",
+          "doff": "",
+          "start": "",
+          "code": "",
+          "std": "35.8",
+          "dt_mc": "",
+          "dt_proc": "",
+          "loss": "35.8",
+          "pct_loss": "7.5%",
+          "overlap": "",
+          "ket": "",
+          "status": "Plan",
+          "eff": "100.0%"
+        },
+        {
           "key": "20261201-MS-L 11-PLAN",
           "date": "12/1/2026",
           "shift": "MS",
@@ -11314,12 +11358,12 @@
           "std": "35.8",
           "dt_mc": "",
           "dt_proc": "",
-          "loss": "35.8",
-          "pct_loss": "7.5%",
+          "loss": "",
+          "pct_loss": "",
           "overlap": "",
           "ket": "",
           "status": "Plan",
-          "eff": "100.0%"
+          "eff": "0.0%"
         },
         {
           "key": "20261201-MS-L 5-PLAN",
@@ -12524,6 +12568,28 @@
       "eff": ""
     },
     {
+      "key": "20261201-MS-L 14-PLAN",
+      "date": "12/1/2026",
+      "shift": "MS",
+      "cluster": "CM6",
+      "group": "TBR L",
+      "mc": "L 14",
+      "jenis": "GF",
+      "plan": "07:00",
+      "doff": "",
+      "start": "",
+      "code": "",
+      "std": "35.8",
+      "dt_mc": "",
+      "dt_proc": "",
+      "loss": "35.8",
+      "pct_loss": "7.5%",
+      "overlap": "",
+      "ket": "",
+      "status": "Plan",
+      "eff": "100.0%"
+    },
+    {
       "key": "20261201-MS-L 11-PLAN",
       "date": "12/1/2026",
       "shift": "MS",
@@ -12560,12 +12626,12 @@
       "std": "35.8",
       "dt_mc": "",
       "dt_proc": "",
-      "loss": "35.8",
-      "pct_loss": "7.5%",
+      "loss": "",
+      "pct_loss": "",
       "overlap": "",
       "ket": "",
       "status": "Plan",
-      "eff": "100.0%"
+      "eff": "0.0%"
     },
     {
       "key": "20261201-MS-L 5-PLAN",
