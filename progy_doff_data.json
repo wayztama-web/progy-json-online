@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T01:40:26.874Z",
+  "updatedAt": "2026-12-01T01:45:29.771Z",
   "source": "Hizriyan",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -244,6 +244,28 @@
           }
         ],
         "cm6": [
+          {
+            "key": "20261201-MS-DT 2-REP-0600",
+            "date": "12/1/2026",
+            "shift": "MS",
+            "cluster": "CM6",
+            "group": "DT",
+            "mc": "DT 2",
+            "jenis": "MTN",
+            "plan": "",
+            "doff": "06:00",
+            "start": "",
+            "code": "REP",
+            "std": "13.5",
+            "dt_mc": "1080",
+            "dt_proc": "",
+            "loss": "",
+            "pct_loss": "",
+            "overlap": "",
+            "ket": "MC PROBLEM DELIVERY DRIVE",
+            "status": "0",
+            "eff": ""
+          },
           {
             "key": "20261201-MS-Delta 4-PLAN",
             "date": "12/1/2026",
@@ -523,12 +545,12 @@
             "std": "35.8",
             "dt_mc": "",
             "dt_proc": "",
-            "loss": "35.8",
-            "pct_loss": "7.5%",
+            "loss": "",
+            "pct_loss": "",
             "overlap": "",
             "ket": "",
             "status": "Plan",
-            "eff": "100.0%"
+            "eff": "0.0%"
           },
           {
             "key": "20261201-MS-L 3-PLAN",
@@ -11058,6 +11080,28 @@
       ],
       "cm6": [
         {
+          "key": "20261201-MS-DT 2-REP-0600",
+          "date": "12/1/2026",
+          "shift": "MS",
+          "cluster": "CM6",
+          "group": "DT",
+          "mc": "DT 2",
+          "jenis": "MTN",
+          "plan": "",
+          "doff": "06:00",
+          "start": "",
+          "code": "REP",
+          "std": "13.5",
+          "dt_mc": "1080",
+          "dt_proc": "",
+          "loss": "",
+          "pct_loss": "",
+          "overlap": "",
+          "ket": "MC PROBLEM DELIVERY DRIVE",
+          "status": "0",
+          "eff": ""
+        },
+        {
           "key": "20261201-MS-Delta 4-PLAN",
           "date": "12/1/2026",
           "shift": "MS",
@@ -11336,12 +11380,12 @@
           "std": "35.8",
           "dt_mc": "",
           "dt_proc": "",
-          "loss": "35.8",
-          "pct_loss": "7.5%",
+          "loss": "",
+          "pct_loss": "",
           "overlap": "",
           "ket": "",
           "status": "Plan",
-          "eff": "100.0%"
+          "eff": "0.0%"
         },
         {
           "key": "20261201-MS-L 3-PLAN",
@@ -12326,6 +12370,28 @@
       "eff": "0.0%"
     },
     {
+      "key": "20261201-MS-DT 2-REP-0600",
+      "date": "12/1/2026",
+      "shift": "MS",
+      "cluster": "CM6",
+      "group": "DT",
+      "mc": "DT 2",
+      "jenis": "MTN",
+      "plan": "",
+      "doff": "06:00",
+      "start": "",
+      "code": "REP",
+      "std": "13.5",
+      "dt_mc": "1080",
+      "dt_proc": "",
+      "loss": "",
+      "pct_loss": "",
+      "overlap": "",
+      "ket": "MC PROBLEM DELIVERY DRIVE",
+      "status": "0",
+      "eff": ""
+    },
+    {
       "key": "20261201-MS-Delta 4-PLAN",
       "date": "12/1/2026",
       "shift": "MS",
@@ -12604,12 +12670,12 @@
       "std": "35.8",
       "dt_mc": "",
       "dt_proc": "",
-      "loss": "35.8",
-      "pct_loss": "7.5%",
+      "loss": "",
+      "pct_loss": "",
       "overlap": "",
       "ket": "",
       "status": "Plan",
-      "eff": "100.0%"
+      "eff": "0.0%"
     },
     {
       "key": "20261201-MS-L 3-PLAN",
