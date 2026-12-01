@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T06:50:37.471Z",
+  "updatedAt": "2026-12-01T07:00:51.727Z",
   "source": "Hizriyan",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -473,18 +473,18 @@
             "mc": "DT 7",
             "jenis": "GF",
             "plan": "13:30",
-            "doff": "",
+            "doff": "13:30",
             "start": "",
-            "code": "",
+            "code": "GF",
             "std": "82.7",
-            "dt_mc": "",
-            "dt_proc": "",
-            "loss": "82.7",
-            "pct_loss": "17.2%",
+            "dt_mc": "630",
+            "dt_proc": "630",
+            "loss": "-547.3",
+            "pct_loss": "-114.0%",
             "overlap": "",
             "ket": "",
             "status": "Plan",
-            "eff": "100.0%"
+            "eff": "-661.5%"
           },
           {
             "key": "20261201-MS-L 11-PLAN",
@@ -10850,10 +10850,10 @@
     }
   },
   "dateSelector": "12/1/2026",
-  "shiftSelector": "MS",
+  "shiftSelector": "AS",
   "productionDateSerial": 46357,
   "productionDateText": "12/1/2026",
-  "shiftSet": "MS",
+  "shiftSet": "AS",
   "shifts": {
     "MS": {
       "cm3": [
@@ -11308,18 +11308,18 @@
           "mc": "DT 7",
           "jenis": "GF",
           "plan": "13:30",
-          "doff": "",
+          "doff": "13:30",
           "start": "",
-          "code": "",
+          "code": "GF",
           "std": "82.7",
-          "dt_mc": "",
-          "dt_proc": "",
-          "loss": "82.7",
-          "pct_loss": "17.2%",
+          "dt_mc": "630",
+          "dt_proc": "630",
+          "loss": "-547.3",
+          "pct_loss": "-114.0%",
           "overlap": "",
           "ket": "",
           "status": "Plan",
-          "eff": "100.0%"
+          "eff": "-661.5%"
         },
         {
           "key": "20261201-MS-L 11-PLAN",
@@ -12598,18 +12598,18 @@
       "mc": "DT 7",
       "jenis": "GF",
       "plan": "13:30",
-      "doff": "",
+      "doff": "13:30",
       "start": "",
-      "code": "",
+      "code": "GF",
       "std": "82.7",
-      "dt_mc": "",
-      "dt_proc": "",
-      "loss": "82.7",
-      "pct_loss": "17.2%",
+      "dt_mc": "630",
+      "dt_proc": "630",
+      "loss": "-547.3",
+      "pct_loss": "-114.0%",
       "overlap": "",
       "ket": "",
       "status": "Plan",
-      "eff": "100.0%"
+      "eff": "-661.5%"
     },
     {
       "key": "20261201-MS-L 11-PLAN",
