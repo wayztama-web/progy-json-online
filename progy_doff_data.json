@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T07:21:57.263Z",
+  "updatedAt": "2026-12-02T07:26:57.989Z",
   "source": "Eko BY",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -622,6 +622,28 @@
       },
       "AS": {
         "cm3": [
+          {
+            "key": "20261202-AS-Heli 8-PLAN",
+            "date": "12/2/2026",
+            "shift": "AS",
+            "cluster": "CM3",
+            "group": "Alidra Heli",
+            "mc": "Heli 8",
+            "jenis": "GF",
+            "plan": "17:00",
+            "doff": "",
+            "start": "",
+            "code": "",
+            "std": "97.3",
+            "dt_mc": "",
+            "dt_proc": "",
+            "loss": "97.3",
+            "pct_loss": "20.3%",
+            "overlap": "",
+            "ket": "",
+            "status": "Plan",
+            "eff": "100.0%"
+          },
           {
             "key": "20261202-AS-DT 9-PLAN",
             "date": "12/2/2026",
@@ -11944,6 +11966,28 @@
     "AS": {
       "cm3": [
         {
+          "key": "20261202-AS-Heli 8-PLAN",
+          "date": "12/2/2026",
+          "shift": "AS",
+          "cluster": "CM3",
+          "group": "Alidra Heli",
+          "mc": "Heli 8",
+          "jenis": "GF",
+          "plan": "17:00",
+          "doff": "",
+          "start": "",
+          "code": "",
+          "std": "97.3",
+          "dt_mc": "",
+          "dt_proc": "",
+          "loss": "97.3",
+          "pct_loss": "20.3%",
+          "overlap": "",
+          "ket": "",
+          "status": "Plan",
+          "eff": "100.0%"
+        },
+        {
           "key": "20261202-AS-DT 9-PLAN",
           "date": "12/2/2026",
           "shift": "AS",
@@ -13318,6 +13362,28 @@
       "ket": "",
       "status": "Plan",
       "eff": "0.0%"
+    },
+    {
+      "key": "20261202-AS-Heli 8-PLAN",
+      "date": "12/2/2026",
+      "shift": "AS",
+      "cluster": "CM3",
+      "group": "Alidra Heli",
+      "mc": "Heli 8",
+      "jenis": "GF",
+      "plan": "17:00",
+      "doff": "",
+      "start": "",
+      "code": "",
+      "std": "97.3",
+      "dt_mc": "",
+      "dt_proc": "",
+      "loss": "97.3",
+      "pct_loss": "20.3%",
+      "overlap": "",
+      "ket": "",
+      "status": "Plan",
+      "eff": "100.0%"
     },
     {
       "key": "20261202-AS-DT 9-PLAN",
