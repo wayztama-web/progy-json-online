@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:14:01.348Z",
+  "updatedAt": "2026-12-03T18:19:00.797Z",
   "source": "Wahyu S",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -1228,7 +1228,7 @@
             "dt_proc": "85",
             "loss": "-2.3",
             "pct_loss": "-0.5%",
-            "overlap": "400",
+            "overlap": "475",
             "ket": "",
             "status": "Plan",
             "eff": "-2.7%"
@@ -1287,17 +1287,17 @@
             "jenis": "D",
             "plan": "18:30",
             "doff": "18:30",
-            "start": "20:45",
-            "code": "D",
+            "start": "22:00",
+            "code": "L",
             "std": "13.5",
-            "dt_mc": "135",
-            "dt_proc": "135",
-            "loss": "-121.5",
-            "pct_loss": "-25.3%",
+            "dt_mc": "210",
+            "dt_proc": "",
+            "loss": "",
+            "pct_loss": "",
             "overlap": "",
             "ket": "",
             "status": "Plan",
-            "eff": "-903.4%"
+            "eff": ""
           },
           {
             "key": "20261203-AS-DT 12-PLAN",
