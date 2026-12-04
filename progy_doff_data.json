@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T06:59:40.292Z",
+  "updatedAt": "2026-12-04T07:04:40.079Z",
   "source": "Wirawan",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -53,18 +53,18 @@
             "mc": "Heli 2",
             "jenis": "GF",
             "plan": "11:40",
-            "doff": "",
+            "doff": "11:40",
             "start": "",
-            "code": "",
+            "code": "GF",
             "std": "97.3",
-            "dt_mc": "",
-            "dt_proc": "",
-            "loss": "97.3",
-            "pct_loss": "20.3%",
+            "dt_mc": "-700",
+            "dt_proc": "740",
+            "loss": "-642.7",
+            "pct_loss": "-133.9%",
             "overlap": "",
             "ket": "",
             "status": "Plan",
-            "eff": "100.0%"
+            "eff": "-660.3%"
           },
           {
             "key": "20261204-MS-DT 12-PLAN",
@@ -11335,10 +11335,10 @@
     }
   },
   "dateSelector": "12/4/2026",
-  "shiftSelector": "MS",
+  "shiftSelector": "AS",
   "productionDateSerial": 46360,
   "productionDateText": "12/4/2026",
-  "shiftSet": "MS",
+  "shiftSet": "AS",
   "shifts": {
     "MS": {
       "cm3": [
@@ -11373,18 +11373,18 @@
           "mc": "Heli 2",
           "jenis": "GF",
           "plan": "11:40",
-          "doff": "",
+          "doff": "11:40",
           "start": "",
-          "code": "",
+          "code": "GF",
           "std": "97.3",
-          "dt_mc": "",
-          "dt_proc": "",
-          "loss": "97.3",
-          "pct_loss": "20.3%",
+          "dt_mc": "-700",
+          "dt_proc": "740",
+          "loss": "-642.7",
+          "pct_loss": "-133.9%",
           "overlap": "",
           "ket": "",
           "status": "Plan",
-          "eff": "100.0%"
+          "eff": "-660.3%"
         },
         {
           "key": "20261204-MS-DT 12-PLAN",
@@ -12556,18 +12556,18 @@
       "mc": "Heli 2",
       "jenis": "GF",
       "plan": "11:40",
-      "doff": "",
+      "doff": "11:40",
       "start": "",
-      "code": "",
+      "code": "GF",
       "std": "97.3",
-      "dt_mc": "",
-      "dt_proc": "",
-      "loss": "97.3",
-      "pct_loss": "20.3%",
+      "dt_mc": "-700",
+      "dt_proc": "740",
+      "loss": "-642.7",
+      "pct_loss": "-133.9%",
       "overlap": "",
       "ket": "",
       "status": "Plan",
-      "eff": "100.0%"
+      "eff": "-660.3%"
     },
     {
       "key": "20261204-MS-DT 12-PLAN",
