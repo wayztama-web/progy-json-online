@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T05:35:49.105Z",
+  "updatedAt": "2026-12-05T05:40:45.268Z",
   "source": "Wirawan",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -551,6 +551,28 @@
             "ket": "",
             "status": "Plan",
             "eff": "0.0%"
+          },
+          {
+            "key": "20261205-MS-L 12-REP-1235",
+            "date": "12/5/2026",
+            "shift": "MS",
+            "cluster": "CM6",
+            "group": "TBR L",
+            "mc": "L 12",
+            "jenis": "MTN",
+            "plan": "",
+            "doff": "12:35",
+            "start": "",
+            "code": "REP",
+            "std": "35.8",
+            "dt_mc": "685",
+            "dt_proc": "",
+            "loss": "",
+            "pct_loss": "",
+            "overlap": "",
+            "ket": "Tali emergency ketarik",
+            "status": "0",
+            "eff": ""
           }
         ]
       },
@@ -11848,6 +11870,28 @@
           "ket": "",
           "status": "Plan",
           "eff": "0.0%"
+        },
+        {
+          "key": "20261205-MS-L 12-REP-1235",
+          "date": "12/5/2026",
+          "shift": "MS",
+          "cluster": "CM6",
+          "group": "TBR L",
+          "mc": "L 12",
+          "jenis": "MTN",
+          "plan": "",
+          "doff": "12:35",
+          "start": "",
+          "code": "REP",
+          "std": "35.8",
+          "dt_mc": "685",
+          "dt_proc": "",
+          "loss": "",
+          "pct_loss": "",
+          "overlap": "",
+          "ket": "Tali emergency ketarik",
+          "status": "0",
+          "eff": ""
         }
       ]
     },
@@ -12940,6 +12984,28 @@
       "ket": "",
       "status": "Plan",
       "eff": "0.0%"
+    },
+    {
+      "key": "20261205-MS-L 12-REP-1235",
+      "date": "12/5/2026",
+      "shift": "MS",
+      "cluster": "CM6",
+      "group": "TBR L",
+      "mc": "L 12",
+      "jenis": "MTN",
+      "plan": "",
+      "doff": "12:35",
+      "start": "",
+      "code": "REP",
+      "std": "35.8",
+      "dt_mc": "685",
+      "dt_proc": "",
+      "loss": "",
+      "pct_loss": "",
+      "overlap": "",
+      "ket": "Tali emergency ketarik",
+      "status": "0",
+      "eff": ""
     },
     {
       "key": "20261205-NS-Heli 1-PLAN",
