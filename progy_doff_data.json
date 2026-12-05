@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T22:41:29.351Z",
+  "updatedAt": "2026-12-05T22:46:30.289Z",
   "source": "Hizriyan",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -591,18 +591,18 @@
             "mc": "L 10",
             "jenis": "GF",
             "plan": "04:00",
-            "doff": "",
+            "doff": "05:30",
             "start": "",
-            "code": "",
+            "code": "L",
             "std": "35.8",
-            "dt_mc": "",
+            "dt_mc": "1110",
             "dt_proc": "",
-            "loss": "35.8",
-            "pct_loss": "7.5%",
+            "loss": "",
+            "pct_loss": "",
             "overlap": "",
             "ket": "",
             "status": "Plan",
-            "eff": "100.0%"
+            "eff": ""
           }
         ]
       }
@@ -11975,18 +11975,18 @@
           "mc": "L 10",
           "jenis": "GF",
           "plan": "04:00",
-          "doff": "",
+          "doff": "05:30",
           "start": "",
-          "code": "",
+          "code": "L",
           "std": "35.8",
-          "dt_mc": "",
+          "dt_mc": "1110",
           "dt_proc": "",
-          "loss": "35.8",
-          "pct_loss": "7.5%",
+          "loss": "",
+          "pct_loss": "",
           "overlap": "",
           "ket": "",
           "status": "Plan",
-          "eff": "100.0%"
+          "eff": ""
         }
       ]
     }
@@ -12551,18 +12551,18 @@
       "mc": "L 10",
       "jenis": "GF",
       "plan": "04:00",
-      "doff": "",
+      "doff": "05:30",
       "start": "",
-      "code": "",
+      "code": "L",
       "std": "35.8",
-      "dt_mc": "",
+      "dt_mc": "1110",
       "dt_proc": "",
-      "loss": "35.8",
-      "pct_loss": "7.5%",
+      "loss": "",
+      "pct_loss": "",
       "overlap": "",
       "ket": "",
       "status": "Plan",
-      "eff": "100.0%"
+      "eff": ""
     }
   ]
 }
