@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T22:57:40.556Z",
-  "source": "Hizriyan",
+  "updatedAt": "2026-12-06T23:07:40.480Z",
+  "source": "Wirawan",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
-  "si": "Hizriyan",
+  "si": "Wirawan",
   "siCell": "BV5",
-  "siValue": "Hizriyan",
+  "siValue": "Wirawan",
   "siReadMode": "BV5 read before date and shift history update",
   "historyDays": 7,
   "latestDate": "2026-12-07",
@@ -11311,10 +11311,10 @@
     }
   },
   "dateSelector": "12/7/2026",
-  "shiftSelector": "NS",
+  "shiftSelector": "MS",
   "productionDateSerial": 46363,
   "productionDateText": "12/7/2026",
-  "shiftSet": "NS",
+  "shiftSet": "MS",
   "shifts": {
     "MS": {
       "cm3": [],
