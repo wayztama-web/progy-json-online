@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:48:30.598Z",
+  "updatedAt": "2026-12-07T14:53:37.483Z",
   "source": "Wahyu S",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -1227,18 +1227,18 @@
             "mc": "L 6",
             "jenis": "GF",
             "plan": "21:45",
-            "doff": "",
+            "doff": "21:45",
             "start": "",
-            "code": "",
+            "code": "L",
             "std": "35.8",
-            "dt_mc": "",
+            "dt_mc": "135",
             "dt_proc": "",
-            "loss": "35.8",
-            "pct_loss": "7.5%",
+            "loss": "",
+            "pct_loss": "",
             "overlap": "",
             "ket": "",
             "status": "Plan",
-            "eff": "100.0%"
+            "eff": ""
           }
         ]
       },
@@ -13737,18 +13737,18 @@
           "mc": "L 6",
           "jenis": "GF",
           "plan": "21:45",
-          "doff": "",
+          "doff": "21:45",
           "start": "",
-          "code": "",
+          "code": "L",
           "std": "35.8",
-          "dt_mc": "",
+          "dt_mc": "135",
           "dt_proc": "",
-          "loss": "35.8",
-          "pct_loss": "7.5%",
+          "loss": "",
+          "pct_loss": "",
           "overlap": "",
           "ket": "",
           "status": "Plan",
-          "eff": "100.0%"
+          "eff": ""
         }
       ]
     },
@@ -15463,18 +15463,18 @@
       "mc": "L 6",
       "jenis": "GF",
       "plan": "21:45",
-      "doff": "",
+      "doff": "21:45",
       "start": "",
-      "code": "",
+      "code": "L",
       "std": "35.8",
-      "dt_mc": "",
+      "dt_mc": "135",
       "dt_proc": "",
-      "loss": "35.8",
-      "pct_loss": "7.5%",
+      "loss": "",
+      "pct_loss": "",
       "overlap": "",
       "ket": "",
       "status": "Plan",
-      "eff": "100.0%"
+      "eff": ""
     },
     {
       "key": "20261207-NS-Heli 6-PLAN",
