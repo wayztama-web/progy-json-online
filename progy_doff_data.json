@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:03:57.242Z",
+  "updatedAt": "2026-12-08T02:08:58.714Z",
   "source": "Eko BY",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -155,6 +155,28 @@
             "eff": "100.0%"
           },
           {
+            "key": "20261208-MS-DT 8-PLAN",
+            "date": "12/8/2026",
+            "shift": "MS",
+            "cluster": "CM3",
+            "group": "DT New",
+            "mc": "DT 8",
+            "jenis": "D",
+            "plan": "06:50",
+            "doff": "",
+            "start": "",
+            "code": "",
+            "std": "13.5",
+            "dt_mc": "",
+            "dt_proc": "",
+            "loss": "13.5",
+            "pct_loss": "2.8%",
+            "overlap": "",
+            "ket": "",
+            "status": "Plan",
+            "eff": "100.0%"
+          },
+          {
             "key": "20261208-MS-DT 13-PLAN",
             "date": "12/8/2026",
             "shift": "MS",
@@ -191,12 +213,12 @@
             "std": "13.5",
             "dt_mc": "",
             "dt_proc": "",
-            "loss": "13.5",
-            "pct_loss": "2.8%",
+            "loss": "",
+            "pct_loss": "",
             "overlap": "",
             "ket": "",
             "status": "Plan",
-            "eff": "100.0%"
+            "eff": "0.0%"
           },
           {
             "key": "20261208-MS-DT 10-PLAN",
@@ -235,12 +257,12 @@
             "std": "13.5",
             "dt_mc": "",
             "dt_proc": "",
-            "loss": "",
-            "pct_loss": "",
+            "loss": "13.5",
+            "pct_loss": "2.8%",
             "overlap": "",
             "ket": "",
             "status": "Plan",
-            "eff": "0.0%"
+            "eff": "100.0%"
           }
         ],
         "cm6": [
@@ -11915,6 +11937,28 @@
           "eff": "100.0%"
         },
         {
+          "key": "20261208-MS-DT 8-PLAN",
+          "date": "12/8/2026",
+          "shift": "MS",
+          "cluster": "CM3",
+          "group": "DT New",
+          "mc": "DT 8",
+          "jenis": "D",
+          "plan": "06:50",
+          "doff": "",
+          "start": "",
+          "code": "",
+          "std": "13.5",
+          "dt_mc": "",
+          "dt_proc": "",
+          "loss": "13.5",
+          "pct_loss": "2.8%",
+          "overlap": "",
+          "ket": "",
+          "status": "Plan",
+          "eff": "100.0%"
+        },
+        {
           "key": "20261208-MS-DT 13-PLAN",
           "date": "12/8/2026",
           "shift": "MS",
@@ -11951,12 +11995,12 @@
           "std": "13.5",
           "dt_mc": "",
           "dt_proc": "",
-          "loss": "13.5",
-          "pct_loss": "2.8%",
+          "loss": "",
+          "pct_loss": "",
           "overlap": "",
           "ket": "",
           "status": "Plan",
-          "eff": "100.0%"
+          "eff": "0.0%"
         },
         {
           "key": "20261208-MS-DT 10-PLAN",
@@ -11995,12 +12039,12 @@
           "std": "13.5",
           "dt_mc": "",
           "dt_proc": "",
-          "loss": "",
-          "pct_loss": "",
+          "loss": "13.5",
+          "pct_loss": "2.8%",
           "overlap": "",
           "ket": "",
           "status": "Plan",
-          "eff": "0.0%"
+          "eff": "100.0%"
         }
       ],
       "cm6": [
@@ -13097,6 +13141,28 @@
       "eff": "100.0%"
     },
     {
+      "key": "20261208-MS-DT 8-PLAN",
+      "date": "12/8/2026",
+      "shift": "MS",
+      "cluster": "CM3",
+      "group": "DT New",
+      "mc": "DT 8",
+      "jenis": "D",
+      "plan": "06:50",
+      "doff": "",
+      "start": "",
+      "code": "",
+      "std": "13.5",
+      "dt_mc": "",
+      "dt_proc": "",
+      "loss": "13.5",
+      "pct_loss": "2.8%",
+      "overlap": "",
+      "ket": "",
+      "status": "Plan",
+      "eff": "100.0%"
+    },
+    {
       "key": "20261208-MS-DT 13-PLAN",
       "date": "12/8/2026",
       "shift": "MS",
@@ -13133,12 +13199,12 @@
       "std": "13.5",
       "dt_mc": "",
       "dt_proc": "",
-      "loss": "13.5",
-      "pct_loss": "2.8%",
+      "loss": "",
+      "pct_loss": "",
       "overlap": "",
       "ket": "",
       "status": "Plan",
-      "eff": "100.0%"
+      "eff": "0.0%"
     },
     {
       "key": "20261208-MS-DT 10-PLAN",
@@ -13177,12 +13243,12 @@
       "std": "13.5",
       "dt_mc": "",
       "dt_proc": "",
-      "loss": "",
-      "pct_loss": "",
+      "loss": "13.5",
+      "pct_loss": "2.8%",
       "overlap": "",
       "ket": "",
       "status": "Plan",
-      "eff": "0.0%"
+      "eff": "100.0%"
     },
     {
       "key": "20261208-MS-Delta 10-PLAN",
