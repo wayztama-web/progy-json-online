@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T15:04:37.739Z",
-  "source": "Wahyu S",
+  "updatedAt": "2026-12-08T15:09:37.084Z",
+  "source": "Wirawan",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
-  "si": "Wahyu S",
+  "si": "Wirawan",
   "siCell": "BV5",
-  "siValue": "Wahyu S",
+  "siValue": "Wirawan",
   "siReadMode": "BV5 read before date and shift history update",
   "historyDays": 7,
   "latestDate": "2026-12-09",
@@ -52,6 +52,28 @@
             "ket": "",
             "status": "Plan",
             "eff": ""
+          },
+          {
+            "key": "20261209-NS-DT 1-PLAN",
+            "date": "12/9/2026",
+            "shift": "NS",
+            "cluster": "CM6",
+            "group": "TBR DT",
+            "mc": "DT 1",
+            "jenis": "GF",
+            "plan": "22:55",
+            "doff": "",
+            "start": "",
+            "code": "",
+            "std": "82.7",
+            "dt_mc": "",
+            "dt_proc": "",
+            "loss": "82.7",
+            "pct_loss": "17.2%",
+            "overlap": "",
+            "ket": "",
+            "status": "Plan",
+            "eff": "100.0%"
           }
         ]
       }
@@ -10797,6 +10819,28 @@
           "ket": "",
           "status": "Plan",
           "eff": ""
+        },
+        {
+          "key": "20261209-NS-DT 1-PLAN",
+          "date": "12/9/2026",
+          "shift": "NS",
+          "cluster": "CM6",
+          "group": "TBR DT",
+          "mc": "DT 1",
+          "jenis": "GF",
+          "plan": "22:55",
+          "doff": "",
+          "start": "",
+          "code": "",
+          "std": "82.7",
+          "dt_mc": "",
+          "dt_proc": "",
+          "loss": "82.7",
+          "pct_loss": "17.2%",
+          "overlap": "",
+          "ket": "",
+          "status": "Plan",
+          "eff": "100.0%"
         }
       ]
     }
@@ -10823,6 +10867,28 @@
       "ket": "",
       "status": "Plan",
       "eff": ""
+    },
+    {
+      "key": "20261209-NS-DT 1-PLAN",
+      "date": "12/9/2026",
+      "shift": "NS",
+      "cluster": "CM6",
+      "group": "TBR DT",
+      "mc": "DT 1",
+      "jenis": "GF",
+      "plan": "22:55",
+      "doff": "",
+      "start": "",
+      "code": "",
+      "std": "82.7",
+      "dt_mc": "",
+      "dt_proc": "",
+      "loss": "82.7",
+      "pct_loss": "17.2%",
+      "overlap": "",
+      "ket": "",
+      "status": "Plan",
+      "eff": "100.0%"
     }
   ]
 }
