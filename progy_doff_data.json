@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:14:53.284Z",
+  "updatedAt": "2026-12-08T22:19:53.364Z",
   "source": "Wirawan",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -25,7 +25,30 @@
         "cm6": []
       },
       "AS": {
-        "cm3": [],
+        "cm3": [
+          {
+            "key": "20261209-AS-Heli 5-PLAN",
+            "date": "12/9/2026",
+            "shift": "AS",
+            "cluster": "CM3",
+            "group": "Alidra Heli",
+            "mc": "Heli 5",
+            "jenis": "GF",
+            "plan": "14:00",
+            "doff": "14:00",
+            "start": "04:35",
+            "code": "L",
+            "std": "97.3",
+            "dt_mc": "-565",
+            "dt_proc": "",
+            "loss": "",
+            "pct_loss": "",
+            "overlap": "575",
+            "ket": "",
+            "status": "Plan",
+            "eff": ""
+          }
+        ],
         "cm6": []
       },
       "NS": {
@@ -633,28 +656,6 @@
       "MS": {
         "cm3": [
           {
-            "key": "20261208-MS-Heli 5-PLAN",
-            "date": "12/8/2026",
-            "shift": "MS",
-            "cluster": "CM3",
-            "group": "Alidra Heli",
-            "mc": "Heli 5",
-            "jenis": "GF",
-            "plan": "06:30",
-            "doff": "06:30",
-            "start": "09:00",
-            "code": "GF",
-            "std": "97.3",
-            "dt_mc": "150",
-            "dt_proc": "150",
-            "loss": "-52.7",
-            "pct_loss": "-11.0%",
-            "overlap": "420",
-            "ket": "",
-            "status": "Plan",
-            "eff": "-54.1%"
-          },
-          {
             "key": "20261208-MS-Heli 8-PLAN",
             "date": "12/8/2026",
             "shift": "MS",
@@ -671,7 +672,7 @@
             "dt_proc": "70",
             "loss": "-52.2",
             "pct_loss": "-10.9%",
-            "overlap": "45",
+            "overlap": "345",
             "ket": "",
             "status": "Plan",
             "eff": "-293.8%"
@@ -719,6 +720,28 @@
             "ket": "",
             "status": "Plan",
             "eff": "-434.4%"
+          },
+          {
+            "key": "20261208-MS-Heli 5-PLAN",
+            "date": "12/8/2026",
+            "shift": "MS",
+            "cluster": "CM3",
+            "group": "Alidra Heli",
+            "mc": "Heli 5",
+            "jenis": "GF",
+            "plan": "06:30",
+            "doff": "06:30",
+            "start": "14:00",
+            "code": "L",
+            "std": "97.3",
+            "dt_mc": "450",
+            "dt_proc": "",
+            "loss": "",
+            "pct_loss": "",
+            "overlap": "420",
+            "ket": "",
+            "status": "Plan",
+            "eff": ""
           },
           {
             "key": "20261208-MS-Heli 3-PLAN",
@@ -11343,7 +11366,30 @@
       "cm6": []
     },
     "AS": {
-      "cm3": [],
+      "cm3": [
+        {
+          "key": "20261209-AS-Heli 5-PLAN",
+          "date": "12/9/2026",
+          "shift": "AS",
+          "cluster": "CM3",
+          "group": "Alidra Heli",
+          "mc": "Heli 5",
+          "jenis": "GF",
+          "plan": "14:00",
+          "doff": "14:00",
+          "start": "04:35",
+          "code": "L",
+          "std": "97.3",
+          "dt_mc": "-565",
+          "dt_proc": "",
+          "loss": "",
+          "pct_loss": "",
+          "overlap": "575",
+          "ket": "",
+          "status": "Plan",
+          "eff": ""
+        }
+      ],
       "cm6": []
     },
     "NS": {
@@ -11948,6 +11994,28 @@
     }
   },
   "rows": [
+    {
+      "key": "20261209-AS-Heli 5-PLAN",
+      "date": "12/9/2026",
+      "shift": "AS",
+      "cluster": "CM3",
+      "group": "Alidra Heli",
+      "mc": "Heli 5",
+      "jenis": "GF",
+      "plan": "14:00",
+      "doff": "14:00",
+      "start": "04:35",
+      "code": "L",
+      "std": "97.3",
+      "dt_mc": "-565",
+      "dt_proc": "",
+      "loss": "",
+      "pct_loss": "",
+      "overlap": "575",
+      "ket": "",
+      "status": "Plan",
+      "eff": ""
+    },
     {
       "key": "20261209-NS-Heli 6-PLAN",
       "date": "12/9/2026",
