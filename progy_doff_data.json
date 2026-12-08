@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:39:25.948Z",
+  "updatedAt": "2026-12-08T12:44:30.395Z",
   "source": "Wahyu S",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -317,18 +317,18 @@
             "mc": "DT 14",
             "jenis": "D",
             "plan": "10:10",
-            "doff": "",
+            "doff": "10:10",
             "start": "",
             "code": "",
             "std": "13.5",
-            "dt_mc": "",
-            "dt_proc": "",
-            "loss": "13.5",
-            "pct_loss": "2.8%",
+            "dt_mc": "-610",
+            "dt_proc": "830",
+            "loss": "-816.5",
+            "pct_loss": "-170.1%",
             "overlap": "",
             "ket": "",
             "status": "Plan",
-            "eff": "100.0%"
+            "eff": "-6068.9%"
           }
         ],
         "cm6": [
@@ -12783,18 +12783,18 @@
           "mc": "DT 14",
           "jenis": "D",
           "plan": "10:10",
-          "doff": "",
+          "doff": "10:10",
           "start": "",
           "code": "",
           "std": "13.5",
-          "dt_mc": "",
-          "dt_proc": "",
-          "loss": "13.5",
-          "pct_loss": "2.8%",
+          "dt_mc": "-610",
+          "dt_proc": "830",
+          "loss": "-816.5",
+          "pct_loss": "-170.1%",
           "overlap": "",
           "ket": "",
           "status": "Plan",
-          "eff": "100.0%"
+          "eff": "-6068.9%"
         }
       ],
       "cm6": [
@@ -14671,18 +14671,18 @@
       "mc": "DT 14",
       "jenis": "D",
       "plan": "10:10",
-      "doff": "",
+      "doff": "10:10",
       "start": "",
       "code": "",
       "std": "13.5",
-      "dt_mc": "",
-      "dt_proc": "",
-      "loss": "13.5",
-      "pct_loss": "2.8%",
+      "dt_mc": "-610",
+      "dt_proc": "830",
+      "loss": "-816.5",
+      "pct_loss": "-170.1%",
       "overlap": "",
       "ket": "",
       "status": "Plan",
-      "eff": "100.0%"
+      "eff": "-6068.9%"
     },
     {
       "key": "20261208-MS-Delta 10-PLAN",
