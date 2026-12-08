@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:44:51.580Z",
+  "updatedAt": "2026-12-08T19:49:48.559Z",
   "source": "Wirawan",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -1996,17 +1996,17 @@
             "jenis": "GF",
             "plan": "02:30",
             "doff": "02:30",
-            "start": "03:40",
+            "start": "02:00",
             "code": "GF",
             "std": "97.3",
-            "dt_mc": "70",
-            "dt_proc": "70",
-            "loss": "27.3",
-            "pct_loss": "5.7%",
+            "dt_mc": "-30",
+            "dt_proc": "1410",
+            "loss": "-1312.7",
+            "pct_loss": "-273.5%",
             "overlap": "1235",
             "ket": "",
             "status": "Plan",
-            "eff": "28.1%"
+            "eff": "-1348.6%"
           },
           {
             "key": "20261208-NS-Heli 6-PLAN",
