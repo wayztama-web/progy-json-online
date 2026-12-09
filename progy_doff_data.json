@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:21:28.890Z",
+  "updatedAt": "2026-12-09T23:26:28.620Z",
   "source": "Eko BY",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -336,6 +336,28 @@
             "ket": "",
             "status": "Plan",
             "eff": ""
+          },
+          {
+            "key": "20261210-AS-L 2-PLAN",
+            "date": "12/10/2026",
+            "shift": "AS",
+            "cluster": "CM6",
+            "group": "TBR L",
+            "mc": "L 2",
+            "jenis": "GF",
+            "plan": "09:00",
+            "doff": "",
+            "start": "",
+            "code": "",
+            "std": "35.8",
+            "dt_mc": "",
+            "dt_proc": "",
+            "loss": "35.8",
+            "pct_loss": "7.5%",
+            "overlap": "",
+            "ket": "",
+            "status": "Plan",
+            "eff": "100.0%"
           }
         ]
       },
@@ -11811,6 +11833,28 @@
           "ket": "",
           "status": "Plan",
           "eff": ""
+        },
+        {
+          "key": "20261210-AS-L 2-PLAN",
+          "date": "12/10/2026",
+          "shift": "AS",
+          "cluster": "CM6",
+          "group": "TBR L",
+          "mc": "L 2",
+          "jenis": "GF",
+          "plan": "09:00",
+          "doff": "",
+          "start": "",
+          "code": "",
+          "std": "35.8",
+          "dt_mc": "",
+          "dt_proc": "",
+          "loss": "35.8",
+          "pct_loss": "7.5%",
+          "overlap": "",
+          "ket": "",
+          "status": "Plan",
+          "eff": "100.0%"
         }
       ]
     },
@@ -12547,6 +12591,28 @@
       "ket": "",
       "status": "Plan",
       "eff": ""
+    },
+    {
+      "key": "20261210-AS-L 2-PLAN",
+      "date": "12/10/2026",
+      "shift": "AS",
+      "cluster": "CM6",
+      "group": "TBR L",
+      "mc": "L 2",
+      "jenis": "GF",
+      "plan": "09:00",
+      "doff": "",
+      "start": "",
+      "code": "",
+      "std": "35.8",
+      "dt_mc": "",
+      "dt_proc": "",
+      "loss": "35.8",
+      "pct_loss": "7.5%",
+      "overlap": "",
+      "ket": "",
+      "status": "Plan",
+      "eff": "100.0%"
     },
     {
       "key": "20261210-NS-DT 10-PLAN",
