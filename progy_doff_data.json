@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T21:51:27.032Z",
+  "updatedAt": "2026-12-09T21:56:28.119Z",
   "source": "Wirawan",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -1605,7 +1605,7 @@
             "dt_proc": "60",
             "loss": "",
             "pct_loss": "",
-            "overlap": "",
+            "overlap": "240",
             "ket": "",
             "status": "Plan",
             "eff": "0.0%"
@@ -1642,10 +1642,10 @@
             "jenis": "GF",
             "plan": "21:45",
             "doff": "21:40",
-            "start": "",
+            "start": "22:00",
             "code": "L",
             "std": "35.8",
-            "dt_mc": "140",
+            "dt_mc": "20",
             "dt_proc": "",
             "loss": "",
             "pct_loss": "",
