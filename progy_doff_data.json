@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T06:20:32.746Z",
+  "updatedAt": "2026-12-09T06:25:32.425Z",
   "source": "Eko BY",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -2404,28 +2404,6 @@
             "eff": "0.0%"
           },
           {
-            "key": "20261208-AS-L 8-PLAN",
-            "date": "12/8/2026",
-            "shift": "AS",
-            "cluster": "CM6",
-            "group": "TBR L",
-            "mc": "L 8",
-            "jenis": "GF",
-            "plan": "14:30",
-            "doff": "15:00",
-            "start": "16:10",
-            "code": "GF",
-            "std": "35.8",
-            "dt_mc": "70",
-            "dt_proc": "70",
-            "loss": "",
-            "pct_loss": "",
-            "overlap": "330",
-            "ket": "",
-            "status": "Plan",
-            "eff": "0.0%"
-          },
-          {
             "key": "20261208-AS-L 10-PLAN",
             "date": "12/8/2026",
             "shift": "AS",
@@ -2442,7 +2420,7 @@
             "dt_proc": "150",
             "loss": "",
             "pct_loss": "",
-            "overlap": "130",
+            "overlap": "480",
             "ket": "",
             "status": "Plan",
             "eff": "0.0%"
@@ -2462,12 +2440,12 @@
             "std": "35.8",
             "dt_mc": "185",
             "dt_proc": "185",
-            "loss": "-149.2",
-            "pct_loss": "-31.1%",
+            "loss": "",
+            "pct_loss": "",
             "overlap": "150",
             "ket": "",
             "status": "Plan",
-            "eff": "-417.0%"
+            "eff": "0.0%"
           },
           {
             "key": "20261208-AS-L 1-PLAN",
@@ -2503,7 +2481,7 @@
             "doff": "19:50",
             "start": "20:30",
             "code": "GF",
-            "std": "35.78571429",
+            "std": "35.8",
             "dt_mc": "40",
             "dt_proc": "40",
             "loss": "-4.2",
@@ -2534,6 +2512,28 @@
             "ket": "",
             "status": "Plan",
             "eff": "-95.6%"
+          },
+          {
+            "key": "20261208-AS-L 8-PLAN",
+            "date": "12/8/2026",
+            "shift": "AS",
+            "cluster": "CM6",
+            "group": "TBR L",
+            "mc": "L 8",
+            "jenis": "GF",
+            "plan": "14:30",
+            "doff": "15:00",
+            "start": "22:00",
+            "code": "L",
+            "std": "35.78571429",
+            "dt_mc": "420",
+            "dt_proc": "",
+            "loss": "",
+            "pct_loss": "",
+            "overlap": "330",
+            "ket": "",
+            "status": "Plan",
+            "eff": ""
           }
         ]
       },
