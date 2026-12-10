@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:57:35.970Z",
+  "updatedAt": "2026-12-10T23:02:35.736Z",
   "source": "Wirawan",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -11487,10 +11487,10 @@
     }
   },
   "dateSelector": "12/11/2026",
-  "shiftSelector": "NS",
+  "shiftSelector": "MS",
   "productionDateSerial": 46367,
   "productionDateText": "12/11/2026",
-  "shiftSet": "NS",
+  "shiftSet": "MS",
   "shifts": {
     "MS": {
       "cm3": [],
