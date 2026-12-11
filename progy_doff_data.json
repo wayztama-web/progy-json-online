@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T14:08:35.204Z",
+  "updatedAt": "2026-12-11T14:13:36.379Z",
   "source": "Wahyu S",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -1206,17 +1206,17 @@
             "jenis": "GF",
             "plan": "21:40",
             "doff": "19:30",
-            "start": "",
+            "start": "21:10",
             "code": "GF",
             "std": "35.8",
-            "dt_mc": "270",
-            "dt_proc": "270",
-            "loss": "-234.2",
-            "pct_loss": "-48.8%",
+            "dt_mc": "100",
+            "dt_proc": "100",
+            "loss": "-64.2",
+            "pct_loss": "-13.4%",
             "overlap": "",
             "ket": "",
             "status": "Plan",
-            "eff": "-654.5%"
+            "eff": "-179.4%"
           }
         ]
       },
@@ -13870,17 +13870,17 @@
           "jenis": "GF",
           "plan": "21:40",
           "doff": "19:30",
-          "start": "",
+          "start": "21:10",
           "code": "GF",
           "std": "35.8",
-          "dt_mc": "270",
-          "dt_proc": "270",
-          "loss": "-234.2",
-          "pct_loss": "-48.8%",
+          "dt_mc": "100",
+          "dt_proc": "100",
+          "loss": "-64.2",
+          "pct_loss": "-13.4%",
           "overlap": "",
           "ket": "",
           "status": "Plan",
-          "eff": "-654.5%"
+          "eff": "-179.4%"
         }
       ]
     },
@@ -15662,17 +15662,17 @@
       "jenis": "GF",
       "plan": "21:40",
       "doff": "19:30",
-      "start": "",
+      "start": "21:10",
       "code": "GF",
       "std": "35.8",
-      "dt_mc": "270",
-      "dt_proc": "270",
-      "loss": "-234.2",
-      "pct_loss": "-48.8%",
+      "dt_mc": "100",
+      "dt_proc": "100",
+      "loss": "-64.2",
+      "pct_loss": "-13.4%",
       "overlap": "",
       "ket": "",
       "status": "Plan",
-      "eff": "-654.5%"
+      "eff": "-179.4%"
     },
     {
       "key": "20261211-NS-Heli 5-PLAN",
