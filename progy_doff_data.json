@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:13:05.536Z",
+  "updatedAt": "2026-12-11T07:18:08.912Z",
   "source": "Wahyu S",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -800,6 +800,28 @@
           }
         ],
         "cm6": [
+          {
+            "key": "20261211-AS-Delta 2-PLAN",
+            "date": "12/11/2026",
+            "shift": "AS",
+            "cluster": "CM6",
+            "group": "TBR Delta",
+            "mc": "Delta 2",
+            "jenis": "D",
+            "plan": "20:00",
+            "doff": "",
+            "start": "",
+            "code": "",
+            "std": "8.3",
+            "dt_mc": "",
+            "dt_proc": "",
+            "loss": "8.3",
+            "pct_loss": "1.7%",
+            "overlap": "",
+            "ket": "",
+            "status": "Plan",
+            "eff": "100.0%"
+          },
           {
             "key": "20261211-AS-DT 4-PLAN",
             "date": "12/11/2026",
@@ -13157,6 +13179,28 @@
       ],
       "cm6": [
         {
+          "key": "20261211-AS-Delta 2-PLAN",
+          "date": "12/11/2026",
+          "shift": "AS",
+          "cluster": "CM6",
+          "group": "TBR Delta",
+          "mc": "Delta 2",
+          "jenis": "D",
+          "plan": "20:00",
+          "doff": "",
+          "start": "",
+          "code": "",
+          "std": "8.3",
+          "dt_mc": "",
+          "dt_proc": "",
+          "loss": "8.3",
+          "pct_loss": "1.7%",
+          "overlap": "",
+          "ket": "",
+          "status": "Plan",
+          "eff": "100.0%"
+        },
+        {
           "key": "20261211-AS-DT 4-PLAN",
           "date": "12/11/2026",
           "shift": "AS",
@@ -14639,6 +14683,28 @@
       "ket": "",
       "status": "Plan",
       "eff": "0.0%"
+    },
+    {
+      "key": "20261211-AS-Delta 2-PLAN",
+      "date": "12/11/2026",
+      "shift": "AS",
+      "cluster": "CM6",
+      "group": "TBR Delta",
+      "mc": "Delta 2",
+      "jenis": "D",
+      "plan": "20:00",
+      "doff": "",
+      "start": "",
+      "code": "",
+      "std": "8.3",
+      "dt_mc": "",
+      "dt_proc": "",
+      "loss": "8.3",
+      "pct_loss": "1.7%",
+      "overlap": "",
+      "ket": "",
+      "status": "Plan",
+      "eff": "100.0%"
     },
     {
       "key": "20261211-AS-DT 4-PLAN",
