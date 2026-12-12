@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:44:35.967Z",
+  "updatedAt": "2026-12-12T09:49:37.339Z",
   "source": "Wahyu S",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -2795,7 +2795,7 @@
             "dt_proc": "30",
             "loss": "",
             "pct_loss": "",
-            "overlap": "215",
+            "overlap": "390",
             "ket": "",
             "status": "Plan",
             "eff": "0.0%"
@@ -2823,28 +2823,6 @@
             "eff": "0.0%"
           },
           {
-            "key": "20261211-AS-L 5-PLAN",
-            "date": "12/11/2026",
-            "shift": "AS",
-            "cluster": "CM6",
-            "group": "TBR L",
-            "mc": "L 5",
-            "jenis": "GF",
-            "plan": "18:30",
-            "doff": "18:15",
-            "start": "19:05",
-            "code": "GF",
-            "std": "35.8",
-            "dt_mc": "50",
-            "dt_proc": "50",
-            "loss": "",
-            "pct_loss": "",
-            "overlap": "",
-            "ket": "",
-            "status": "Plan",
-            "eff": "0.0%"
-          },
-          {
             "key": "20261211-AS-L 10-PLAN",
             "date": "12/11/2026",
             "shift": "AS",
@@ -2859,12 +2837,12 @@
             "std": "35.8",
             "dt_mc": "30",
             "dt_proc": "30",
-            "loss": "5.8",
-            "pct_loss": "1.2%",
+            "loss": "",
+            "pct_loss": "",
             "overlap": "",
             "ket": "",
             "status": "Plan",
-            "eff": "16.2%"
+            "eff": "0.0%"
           },
           {
             "key": "20261211-AS-L 14-PLAN",
@@ -2887,6 +2865,28 @@
             "ket": "",
             "status": "Plan",
             "eff": "-179.4%"
+          },
+          {
+            "key": "20261211-AS-L 5-PLAN",
+            "date": "12/11/2026",
+            "shift": "AS",
+            "cluster": "CM6",
+            "group": "TBR L",
+            "mc": "L 5",
+            "jenis": "GF",
+            "plan": "18:30",
+            "doff": "18:15",
+            "start": "22:00",
+            "code": "L",
+            "std": "35.8",
+            "dt_mc": "225",
+            "dt_proc": "",
+            "loss": "",
+            "pct_loss": "",
+            "overlap": "",
+            "ket": "",
+            "status": "Plan",
+            "eff": ""
           }
         ]
       },
