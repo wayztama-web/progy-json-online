@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T23:23:21.544Z",
+  "updatedAt": "2026-12-13T23:28:21.540Z",
   "source": "Wahyu S",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -21,7 +21,52 @@
   "dates": {
     "2026-12-14": {
       "MS": {
-        "cm3": [],
+        "cm3": [
+          {
+            "key": "20261214-MS-Heli 6-PLAN",
+            "date": "12/14/2026",
+            "shift": "MS",
+            "cluster": "CM3",
+            "group": "Alidra Heli",
+            "mc": "Heli 6",
+            "jenis": "GF",
+            "plan": "09:00",
+            "doff": "",
+            "start": "",
+            "code": "",
+            "std": "97.3",
+            "dt_mc": "",
+            "dt_proc": "",
+            "loss": "97.3",
+            "pct_loss": "20.3%",
+            "overlap": "",
+            "ket": "",
+            "status": "Plan",
+            "eff": "100.0%"
+          },
+          {
+            "key": "20261214-MS-Heli 4-PLAN",
+            "date": "12/14/2026",
+            "shift": "MS",
+            "cluster": "CM3",
+            "group": "Alidra Heli",
+            "mc": "Heli 4",
+            "jenis": "D",
+            "plan": "09:35",
+            "doff": "",
+            "start": "",
+            "code": "",
+            "std": "17.8",
+            "dt_mc": "",
+            "dt_proc": "",
+            "loss": "17.8",
+            "pct_loss": "3.7%",
+            "overlap": "",
+            "ket": "",
+            "status": "Plan",
+            "eff": "100.0%"
+          }
+        ],
         "cm6": [
           {
             "key": "20261214-MS-DT 1-PLAN",
@@ -10986,7 +11031,52 @@
   "shiftSet": "MS",
   "shifts": {
     "MS": {
-      "cm3": [],
+      "cm3": [
+        {
+          "key": "20261214-MS-Heli 6-PLAN",
+          "date": "12/14/2026",
+          "shift": "MS",
+          "cluster": "CM3",
+          "group": "Alidra Heli",
+          "mc": "Heli 6",
+          "jenis": "GF",
+          "plan": "09:00",
+          "doff": "",
+          "start": "",
+          "code": "",
+          "std": "97.3",
+          "dt_mc": "",
+          "dt_proc": "",
+          "loss": "97.3",
+          "pct_loss": "20.3%",
+          "overlap": "",
+          "ket": "",
+          "status": "Plan",
+          "eff": "100.0%"
+        },
+        {
+          "key": "20261214-MS-Heli 4-PLAN",
+          "date": "12/14/2026",
+          "shift": "MS",
+          "cluster": "CM3",
+          "group": "Alidra Heli",
+          "mc": "Heli 4",
+          "jenis": "D",
+          "plan": "09:35",
+          "doff": "",
+          "start": "",
+          "code": "",
+          "std": "17.8",
+          "dt_mc": "",
+          "dt_proc": "",
+          "loss": "17.8",
+          "pct_loss": "3.7%",
+          "overlap": "",
+          "ket": "",
+          "status": "Plan",
+          "eff": "100.0%"
+        }
+      ],
       "cm6": [
         {
           "key": "20261214-MS-DT 1-PLAN",
@@ -11794,6 +11884,50 @@
     }
   },
   "rows": [
+    {
+      "key": "20261214-MS-Heli 6-PLAN",
+      "date": "12/14/2026",
+      "shift": "MS",
+      "cluster": "CM3",
+      "group": "Alidra Heli",
+      "mc": "Heli 6",
+      "jenis": "GF",
+      "plan": "09:00",
+      "doff": "",
+      "start": "",
+      "code": "",
+      "std": "97.3",
+      "dt_mc": "",
+      "dt_proc": "",
+      "loss": "97.3",
+      "pct_loss": "20.3%",
+      "overlap": "",
+      "ket": "",
+      "status": "Plan",
+      "eff": "100.0%"
+    },
+    {
+      "key": "20261214-MS-Heli 4-PLAN",
+      "date": "12/14/2026",
+      "shift": "MS",
+      "cluster": "CM3",
+      "group": "Alidra Heli",
+      "mc": "Heli 4",
+      "jenis": "D",
+      "plan": "09:35",
+      "doff": "",
+      "start": "",
+      "code": "",
+      "std": "17.8",
+      "dt_mc": "",
+      "dt_proc": "",
+      "loss": "17.8",
+      "pct_loss": "3.7%",
+      "overlap": "",
+      "ket": "",
+      "status": "Plan",
+      "eff": "100.0%"
+    },
     {
       "key": "20261214-MS-DT 1-PLAN",
       "date": "12/14/2026",
