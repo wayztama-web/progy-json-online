@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:46:06.461Z",
+  "updatedAt": "2026-12-13T15:51:07.197Z",
   "source": "Wirawan",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -515,6 +515,28 @@
             "ket": "",
             "status": "Plan",
             "eff": ""
+          },
+          {
+            "key": "20261214-NS-L 10-PLAN",
+            "date": "12/14/2026",
+            "shift": "NS",
+            "cluster": "CM6",
+            "group": "TBR L",
+            "mc": "L 10",
+            "jenis": "GF",
+            "plan": "05:30",
+            "doff": "",
+            "start": "",
+            "code": "",
+            "std": "35.8",
+            "dt_mc": "",
+            "dt_proc": "",
+            "loss": "",
+            "pct_loss": "",
+            "overlap": "",
+            "ket": "",
+            "status": "Plan",
+            "eff": "0.0%"
           }
         ]
       }
@@ -11171,6 +11193,28 @@
           "ket": "",
           "status": "Plan",
           "eff": ""
+        },
+        {
+          "key": "20261214-NS-L 10-PLAN",
+          "date": "12/14/2026",
+          "shift": "NS",
+          "cluster": "CM6",
+          "group": "TBR L",
+          "mc": "L 10",
+          "jenis": "GF",
+          "plan": "05:30",
+          "doff": "",
+          "start": "",
+          "code": "",
+          "std": "35.8",
+          "dt_mc": "",
+          "dt_proc": "",
+          "loss": "",
+          "pct_loss": "",
+          "overlap": "",
+          "ket": "",
+          "status": "Plan",
+          "eff": "0.0%"
         }
       ]
     }
@@ -11659,6 +11703,28 @@
       "ket": "",
       "status": "Plan",
       "eff": ""
+    },
+    {
+      "key": "20261214-NS-L 10-PLAN",
+      "date": "12/14/2026",
+      "shift": "NS",
+      "cluster": "CM6",
+      "group": "TBR L",
+      "mc": "L 10",
+      "jenis": "GF",
+      "plan": "05:30",
+      "doff": "",
+      "start": "",
+      "code": "",
+      "std": "35.8",
+      "dt_mc": "",
+      "dt_proc": "",
+      "loss": "",
+      "pct_loss": "",
+      "overlap": "",
+      "ket": "",
+      "status": "Plan",
+      "eff": "0.0%"
     }
   ]
 }
