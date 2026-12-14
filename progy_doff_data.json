@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:40:41.860Z",
+  "updatedAt": "2026-12-14T22:45:40.897Z",
   "source": "Eko BY",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -83,18 +83,18 @@
             "mc": "Heli 4",
             "jenis": "GF",
             "plan": "05:25",
-            "doff": "",
+            "doff": "05:30",
             "start": "",
-            "code": "",
+            "code": "GF",
             "std": "97.3",
-            "dt_mc": "",
-            "dt_proc": "",
-            "loss": "97.3",
-            "pct_loss": "20.3%",
+            "dt_mc": "-330",
+            "dt_proc": "1110",
+            "loss": "-1012.7",
+            "pct_loss": "-211.0%",
             "overlap": "",
             "ket": "",
             "status": "Plan",
-            "eff": "100.0%"
+            "eff": "-1040.4%"
           },
           {
             "key": "20261215-NS-DT 9-PLAN",
@@ -237,9 +237,9 @@
             "mc": "DT 13",
             "jenis": "GF",
             "plan": "04:40",
-            "doff": "",
+            "doff": "04:40",
             "start": "",
-            "code": "",
+            "code": "GP",
             "std": "82.7",
             "dt_mc": "",
             "dt_proc": "",
@@ -248,7 +248,7 @@
             "overlap": "",
             "ket": "",
             "status": "Plan",
-            "eff": "0.0%"
+            "eff": ""
           }
         ],
         "cm6": [
@@ -11135,18 +11135,18 @@
           "mc": "Heli 4",
           "jenis": "GF",
           "plan": "05:25",
-          "doff": "",
+          "doff": "05:30",
           "start": "",
-          "code": "",
+          "code": "GF",
           "std": "97.3",
-          "dt_mc": "",
-          "dt_proc": "",
-          "loss": "97.3",
-          "pct_loss": "20.3%",
+          "dt_mc": "-330",
+          "dt_proc": "1110",
+          "loss": "-1012.7",
+          "pct_loss": "-211.0%",
           "overlap": "",
           "ket": "",
           "status": "Plan",
-          "eff": "100.0%"
+          "eff": "-1040.4%"
         },
         {
           "key": "20261215-NS-DT 9-PLAN",
@@ -11289,9 +11289,9 @@
           "mc": "DT 13",
           "jenis": "GF",
           "plan": "04:40",
-          "doff": "",
+          "doff": "04:40",
           "start": "",
-          "code": "",
+          "code": "GP",
           "std": "82.7",
           "dt_mc": "",
           "dt_proc": "",
@@ -11300,7 +11300,7 @@
           "overlap": "",
           "ket": "",
           "status": "Plan",
-          "eff": "0.0%"
+          "eff": ""
         }
       ],
       "cm6": [
@@ -11713,18 +11713,18 @@
       "mc": "Heli 4",
       "jenis": "GF",
       "plan": "05:25",
-      "doff": "",
+      "doff": "05:30",
       "start": "",
-      "code": "",
+      "code": "GF",
       "std": "97.3",
-      "dt_mc": "",
-      "dt_proc": "",
-      "loss": "97.3",
-      "pct_loss": "20.3%",
+      "dt_mc": "-330",
+      "dt_proc": "1110",
+      "loss": "-1012.7",
+      "pct_loss": "-211.0%",
       "overlap": "",
       "ket": "",
       "status": "Plan",
-      "eff": "100.0%"
+      "eff": "-1040.4%"
     },
     {
       "key": "20261215-NS-DT 9-PLAN",
@@ -11867,9 +11867,9 @@
       "mc": "DT 13",
       "jenis": "GF",
       "plan": "04:40",
-      "doff": "",
+      "doff": "04:40",
       "start": "",
-      "code": "",
+      "code": "GP",
       "std": "82.7",
       "dt_mc": "",
       "dt_proc": "",
@@ -11878,7 +11878,7 @@
       "overlap": "",
       "ket": "",
       "status": "Plan",
-      "eff": "0.0%"
+      "eff": ""
     },
     {
       "key": "20261215-NS-Delta 3-PLAN",
