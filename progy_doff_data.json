@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T01:30:49.320Z",
+  "updatedAt": "2026-12-15T01:35:48.292Z",
   "source": "Wahyu S",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -43,6 +43,28 @@
             "ket": "",
             "status": "Plan",
             "eff": "-125.0%"
+          },
+          {
+            "key": "20261215-MS-Heli 4-PLAN",
+            "date": "12/15/2026",
+            "shift": "MS",
+            "cluster": "CM3",
+            "group": "Alidra Heli",
+            "mc": "Heli 4",
+            "jenis": "GF",
+            "plan": "06:00",
+            "doff": "06:00",
+            "start": "08:35",
+            "code": "L",
+            "std": "97.3",
+            "dt_mc": "155",
+            "dt_proc": "",
+            "loss": "",
+            "pct_loss": "",
+            "overlap": "",
+            "ket": "",
+            "status": "Plan",
+            "eff": ""
           },
           {
             "key": "20261215-MS-Heli 6-PLAN",
@@ -191,12 +213,12 @@
             "std": "82.7",
             "dt_mc": "",
             "dt_proc": "",
-            "loss": "82.7",
-            "pct_loss": "17.2%",
+            "loss": "",
+            "pct_loss": "",
             "overlap": "",
             "ket": "",
             "status": "Plan",
-            "eff": "100.0%"
+            "eff": "0.0%"
           },
           {
             "key": "20261215-MS-DT 8-PLAN",
@@ -235,12 +257,12 @@
             "std": "13.5",
             "dt_mc": "",
             "dt_proc": "",
-            "loss": "",
-            "pct_loss": "",
+            "loss": "13.5",
+            "pct_loss": "2.8%",
             "overlap": "",
             "ket": "",
             "status": "Plan",
-            "eff": "0.0%"
+            "eff": "100.0%"
           },
           {
             "key": "20261215-MS-DT 9-PLAN",
@@ -570,17 +592,17 @@
             "jenis": "GF",
             "plan": "05:25",
             "doff": "05:30",
-            "start": "",
-            "code": "GF",
+            "start": "06:00",
+            "code": "L",
             "std": "97.3",
-            "dt_mc": "-330",
-            "dt_proc": "1110",
-            "loss": "-1012.7",
-            "pct_loss": "-211.0%",
+            "dt_mc": "30",
+            "dt_proc": "",
+            "loss": "",
+            "pct_loss": "",
             "overlap": "",
             "ket": "",
             "status": "Plan",
-            "eff": "-1040.4%"
+            "eff": ""
           },
           {
             "key": "20261215-NS-DT 9-PLAN",
@@ -11583,6 +11605,28 @@
           "eff": "-125.0%"
         },
         {
+          "key": "20261215-MS-Heli 4-PLAN",
+          "date": "12/15/2026",
+          "shift": "MS",
+          "cluster": "CM3",
+          "group": "Alidra Heli",
+          "mc": "Heli 4",
+          "jenis": "GF",
+          "plan": "06:00",
+          "doff": "06:00",
+          "start": "08:35",
+          "code": "L",
+          "std": "97.3",
+          "dt_mc": "155",
+          "dt_proc": "",
+          "loss": "",
+          "pct_loss": "",
+          "overlap": "",
+          "ket": "",
+          "status": "Plan",
+          "eff": ""
+        },
+        {
           "key": "20261215-MS-Heli 6-PLAN",
           "date": "12/15/2026",
           "shift": "MS",
@@ -11729,12 +11773,12 @@
           "std": "82.7",
           "dt_mc": "",
           "dt_proc": "",
-          "loss": "82.7",
-          "pct_loss": "17.2%",
+          "loss": "",
+          "pct_loss": "",
           "overlap": "",
           "ket": "",
           "status": "Plan",
-          "eff": "100.0%"
+          "eff": "0.0%"
         },
         {
           "key": "20261215-MS-DT 8-PLAN",
@@ -11773,12 +11817,12 @@
           "std": "13.5",
           "dt_mc": "",
           "dt_proc": "",
-          "loss": "",
-          "pct_loss": "",
+          "loss": "13.5",
+          "pct_loss": "2.8%",
           "overlap": "",
           "ket": "",
           "status": "Plan",
-          "eff": "0.0%"
+          "eff": "100.0%"
         },
         {
           "key": "20261215-MS-DT 9-PLAN",
@@ -12108,17 +12152,17 @@
           "jenis": "GF",
           "plan": "05:25",
           "doff": "05:30",
-          "start": "",
-          "code": "GF",
+          "start": "06:00",
+          "code": "L",
           "std": "97.3",
-          "dt_mc": "-330",
-          "dt_proc": "1110",
-          "loss": "-1012.7",
-          "pct_loss": "-211.0%",
+          "dt_mc": "30",
+          "dt_proc": "",
+          "loss": "",
+          "pct_loss": "",
           "overlap": "",
           "ket": "",
           "status": "Plan",
-          "eff": "-1040.4%"
+          "eff": ""
         },
         {
           "key": "20261215-NS-DT 9-PLAN",
@@ -12655,6 +12699,28 @@
       "eff": "-125.0%"
     },
     {
+      "key": "20261215-MS-Heli 4-PLAN",
+      "date": "12/15/2026",
+      "shift": "MS",
+      "cluster": "CM3",
+      "group": "Alidra Heli",
+      "mc": "Heli 4",
+      "jenis": "GF",
+      "plan": "06:00",
+      "doff": "06:00",
+      "start": "08:35",
+      "code": "L",
+      "std": "97.3",
+      "dt_mc": "155",
+      "dt_proc": "",
+      "loss": "",
+      "pct_loss": "",
+      "overlap": "",
+      "ket": "",
+      "status": "Plan",
+      "eff": ""
+    },
+    {
       "key": "20261215-MS-Heli 6-PLAN",
       "date": "12/15/2026",
       "shift": "MS",
@@ -12801,12 +12867,12 @@
       "std": "82.7",
       "dt_mc": "",
       "dt_proc": "",
-      "loss": "82.7",
-      "pct_loss": "17.2%",
+      "loss": "",
+      "pct_loss": "",
       "overlap": "",
       "ket": "",
       "status": "Plan",
-      "eff": "100.0%"
+      "eff": "0.0%"
     },
     {
       "key": "20261215-MS-DT 8-PLAN",
@@ -12845,12 +12911,12 @@
       "std": "13.5",
       "dt_mc": "",
       "dt_proc": "",
-      "loss": "",
-      "pct_loss": "",
+      "loss": "13.5",
+      "pct_loss": "2.8%",
       "overlap": "",
       "ket": "",
       "status": "Plan",
-      "eff": "0.0%"
+      "eff": "100.0%"
     },
     {
       "key": "20261215-MS-DT 9-PLAN",
@@ -13170,17 +13236,17 @@
       "jenis": "GF",
       "plan": "05:25",
       "doff": "05:30",
-      "start": "",
-      "code": "GF",
+      "start": "06:00",
+      "code": "L",
       "std": "97.3",
-      "dt_mc": "-330",
-      "dt_proc": "1110",
-      "loss": "-1012.7",
-      "pct_loss": "-211.0%",
+      "dt_mc": "30",
+      "dt_proc": "",
+      "loss": "",
+      "pct_loss": "",
       "overlap": "",
       "ket": "",
       "status": "Plan",
-      "eff": "-1040.4%"
+      "eff": ""
     },
     {
       "key": "20261215-NS-DT 9-PLAN",
