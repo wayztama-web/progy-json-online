@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:28:40.730Z",
+  "updatedAt": "2026-12-16T23:33:36.374Z",
   "source": "Wahyu S",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -311,6 +311,28 @@
             "eff": "100.0%"
           },
           {
+            "key": "20261217-MS-Delta 4-PLAN",
+            "date": "12/17/2026",
+            "shift": "MS",
+            "cluster": "CM6",
+            "group": "TBR Delta",
+            "mc": "Delta 4",
+            "jenis": "D",
+            "plan": "06:00",
+            "doff": "",
+            "start": "",
+            "code": "REP",
+            "std": "8.3",
+            "dt_mc": "",
+            "dt_proc": "",
+            "loss": "",
+            "pct_loss": "",
+            "overlap": "",
+            "ket": "",
+            "status": "Plan",
+            "eff": ""
+          },
+          {
             "key": "20261217-MS-Delta 7-PLAN",
             "date": "12/17/2026",
             "shift": "MS",
@@ -523,12 +545,12 @@
             "std": "13.5",
             "dt_mc": "",
             "dt_proc": "",
-            "loss": "13.5",
-            "pct_loss": "2.8%",
+            "loss": "",
+            "pct_loss": "",
             "overlap": "",
             "ket": "",
             "status": "Plan",
-            "eff": "100.0%"
+            "eff": "0.0%"
           },
           {
             "key": "20261217-MS-DT 2-PLAN",
@@ -12004,6 +12026,28 @@
           "eff": "100.0%"
         },
         {
+          "key": "20261217-MS-Delta 4-PLAN",
+          "date": "12/17/2026",
+          "shift": "MS",
+          "cluster": "CM6",
+          "group": "TBR Delta",
+          "mc": "Delta 4",
+          "jenis": "D",
+          "plan": "06:00",
+          "doff": "",
+          "start": "",
+          "code": "REP",
+          "std": "8.3",
+          "dt_mc": "",
+          "dt_proc": "",
+          "loss": "",
+          "pct_loss": "",
+          "overlap": "",
+          "ket": "",
+          "status": "Plan",
+          "eff": ""
+        },
+        {
           "key": "20261217-MS-Delta 7-PLAN",
           "date": "12/17/2026",
           "shift": "MS",
@@ -12216,12 +12260,12 @@
           "std": "13.5",
           "dt_mc": "",
           "dt_proc": "",
-          "loss": "13.5",
-          "pct_loss": "2.8%",
+          "loss": "",
+          "pct_loss": "",
           "overlap": "",
           "ket": "",
           "status": "Plan",
-          "eff": "100.0%"
+          "eff": "0.0%"
         },
         {
           "key": "20261217-MS-DT 2-PLAN",
@@ -13009,6 +13053,28 @@
       "eff": "100.0%"
     },
     {
+      "key": "20261217-MS-Delta 4-PLAN",
+      "date": "12/17/2026",
+      "shift": "MS",
+      "cluster": "CM6",
+      "group": "TBR Delta",
+      "mc": "Delta 4",
+      "jenis": "D",
+      "plan": "06:00",
+      "doff": "",
+      "start": "",
+      "code": "REP",
+      "std": "8.3",
+      "dt_mc": "",
+      "dt_proc": "",
+      "loss": "",
+      "pct_loss": "",
+      "overlap": "",
+      "ket": "",
+      "status": "Plan",
+      "eff": ""
+    },
+    {
       "key": "20261217-MS-Delta 7-PLAN",
       "date": "12/17/2026",
       "shift": "MS",
@@ -13221,12 +13287,12 @@
       "std": "13.5",
       "dt_mc": "",
       "dt_proc": "",
-      "loss": "13.5",
-      "pct_loss": "2.8%",
+      "loss": "",
+      "pct_loss": "",
       "overlap": "",
       "ket": "",
       "status": "Plan",
-      "eff": "100.0%"
+      "eff": "0.0%"
     },
     {
       "key": "20261217-MS-DT 2-PLAN",
