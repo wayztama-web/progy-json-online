@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:18:17.065Z",
+  "updatedAt": "2026-12-16T17:23:18.949Z",
   "source": "Eko BY",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -30,6 +30,28 @@
       },
       "NS": {
         "cm3": [
+          {
+            "key": "20261217-NS-Heli 4-PLAN",
+            "date": "12/17/2026",
+            "shift": "NS",
+            "cluster": "CM3",
+            "group": "Alidra Heli",
+            "mc": "Heli 4",
+            "jenis": "GF",
+            "plan": "22:00",
+            "doff": "22:00",
+            "start": "00:10",
+            "code": "GF",
+            "std": "97.3",
+            "dt_mc": "-1310",
+            "dt_proc": "130",
+            "loss": "-32.7",
+            "pct_loss": "-6.8%",
+            "overlap": "",
+            "ket": "",
+            "status": "Plan",
+            "eff": "-33.6%"
+          },
           {
             "key": "20261217-NS-Heli 5-PLAN",
             "date": "12/17/2026",
@@ -10995,6 +11017,28 @@
     "NS": {
       "cm3": [
         {
+          "key": "20261217-NS-Heli 4-PLAN",
+          "date": "12/17/2026",
+          "shift": "NS",
+          "cluster": "CM3",
+          "group": "Alidra Heli",
+          "mc": "Heli 4",
+          "jenis": "GF",
+          "plan": "22:00",
+          "doff": "22:00",
+          "start": "00:10",
+          "code": "GF",
+          "std": "97.3",
+          "dt_mc": "-1310",
+          "dt_proc": "130",
+          "loss": "-32.7",
+          "pct_loss": "-6.8%",
+          "overlap": "",
+          "ket": "",
+          "status": "Plan",
+          "eff": "-33.6%"
+        },
+        {
           "key": "20261217-NS-Heli 5-PLAN",
           "date": "12/17/2026",
           "shift": "NS",
@@ -11418,6 +11462,28 @@
     }
   },
   "rows": [
+    {
+      "key": "20261217-NS-Heli 4-PLAN",
+      "date": "12/17/2026",
+      "shift": "NS",
+      "cluster": "CM3",
+      "group": "Alidra Heli",
+      "mc": "Heli 4",
+      "jenis": "GF",
+      "plan": "22:00",
+      "doff": "22:00",
+      "start": "00:10",
+      "code": "GF",
+      "std": "97.3",
+      "dt_mc": "-1310",
+      "dt_proc": "130",
+      "loss": "-32.7",
+      "pct_loss": "-6.8%",
+      "overlap": "",
+      "ket": "",
+      "status": "Plan",
+      "eff": "-33.6%"
+    },
     {
       "key": "20261217-NS-Heli 5-PLAN",
       "date": "12/17/2026",
