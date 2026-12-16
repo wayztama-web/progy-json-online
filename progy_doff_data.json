@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:48:28.539Z",
+  "updatedAt": "2026-12-16T19:53:30.704Z",
   "source": "Eko BY",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -2371,18 +2371,18 @@
             "mc": "L 13",
             "jenis": "GF",
             "plan": "22:00",
-            "doff": "",
+            "doff": "22:00",
             "start": "",
-            "code": "L",
+            "code": "GF",
             "std": "35.8",
-            "dt_mc": "",
-            "dt_proc": "",
-            "loss": "",
-            "pct_loss": "",
+            "dt_mc": "120",
+            "dt_proc": "120",
+            "loss": "-84.2",
+            "pct_loss": "-17.5%",
             "overlap": "",
             "ket": "",
             "status": "Plan",
-            "eff": ""
+            "eff": "-235.3%"
           },
           {
             "key": "20261216-NS-L 11-PLAN",
