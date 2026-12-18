@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:36:18.925Z",
+  "updatedAt": "2026-12-18T22:41:19.128Z",
   "source": "Eko BY",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -863,18 +863,18 @@
             "mc": "Delta 5",
             "jenis": "GF",
             "plan": "06:00",
-            "doff": "",
+            "doff": "05:30",
             "start": "",
-            "code": "",
+            "code": "D",
             "std": "112.8",
-            "dt_mc": "",
-            "dt_proc": "",
-            "loss": "112.8",
-            "pct_loss": "23.5%",
+            "dt_mc": "1110",
+            "dt_proc": "1110",
+            "loss": "-997.2",
+            "pct_loss": "-207.8%",
             "overlap": "",
             "ket": "",
             "status": "Plan",
-            "eff": "100.0%"
+            "eff": "-884.0%"
           },
           {
             "key": "20261218-MS-Delta 8-PLAN",
