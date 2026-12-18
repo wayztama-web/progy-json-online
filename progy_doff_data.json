@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:11:16.698Z",
+  "updatedAt": "2026-12-18T22:16:16.289Z",
   "source": "Eko BY",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -269,7 +269,7 @@
             "dt_proc": "20",
             "loss": "-6.5",
             "pct_loss": "-1.4%",
-            "overlap": "1105",
+            "overlap": "1140",
             "ket": "",
             "status": "Plan",
             "eff": "-48.6%"
@@ -1266,10 +1266,10 @@
             "jenis": "MTN",
             "plan": "",
             "doff": "18:30",
-            "start": "21:25",
-            "code": "REP",
+            "start": "22:00",
+            "code": "L",
             "std": "37.1",
-            "dt_mc": "175",
+            "dt_mc": "210",
             "dt_proc": "",
             "loss": "",
             "pct_loss": "",
@@ -11761,7 +11761,7 @@
           "dt_proc": "20",
           "loss": "-6.5",
           "pct_loss": "-1.4%",
-          "overlap": "1105",
+          "overlap": "1140",
           "ket": "",
           "status": "Plan",
           "eff": "-48.6%"
@@ -12227,7 +12227,7 @@
       "dt_proc": "20",
       "loss": "-6.5",
       "pct_loss": "-1.4%",
-      "overlap": "1105",
+      "overlap": "1140",
       "ket": "",
       "status": "Plan",
       "eff": "-48.6%"
