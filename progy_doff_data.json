@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:16:32.888Z",
+  "updatedAt": "2026-12-18T20:21:12.884Z",
   "source": "Eko BY",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -1339,7 +1339,7 @@
             "dt_proc": "120",
             "loss": "-83.0",
             "pct_loss": "-17.3%",
-            "overlap": "375",
+            "overlap": "480",
             "ket": "",
             "status": "Plan",
             "eff": "-223.9%"
@@ -1389,28 +1389,6 @@
             "eff": ""
           },
           {
-            "key": "20261218-AS-Delta 10-PLAN",
-            "date": "12/18/2026",
-            "shift": "AS",
-            "cluster": "CM6",
-            "group": "TBR Delta",
-            "mc": "Delta 10",
-            "jenis": "GF",
-            "plan": "19:15",
-            "doff": "19:20",
-            "start": "20:15",
-            "code": "GF",
-            "std": "37.1",
-            "dt_mc": "55",
-            "dt_proc": "55",
-            "loss": "-18.0",
-            "pct_loss": "-3.7%",
-            "overlap": "",
-            "ket": "",
-            "status": "Plan",
-            "eff": "-48.4%"
-          },
-          {
             "key": "20261218-AS-Delta 4-PLAN",
             "date": "12/18/2026",
             "shift": "AS",
@@ -1431,6 +1409,28 @@
             "ket": "",
             "status": "Plan",
             "eff": "-10.8%"
+          },
+          {
+            "key": "20261218-AS-Delta 10-PLAN",
+            "date": "12/18/2026",
+            "shift": "AS",
+            "cluster": "CM6",
+            "group": "TBR Delta",
+            "mc": "Delta 10",
+            "jenis": "GF",
+            "plan": "19:15",
+            "doff": "19:20",
+            "start": "22:00",
+            "code": "L",
+            "std": "37.1",
+            "dt_mc": "160",
+            "dt_proc": "",
+            "loss": "",
+            "pct_loss": "",
+            "overlap": "",
+            "ket": "",
+            "status": "Plan",
+            "eff": ""
           },
           {
             "key": "20261218-AS-DT 2-PLAN",
