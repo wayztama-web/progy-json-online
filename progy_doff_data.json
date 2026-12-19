@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T06:56:42.415Z",
+  "updatedAt": "2026-12-19T07:01:42.973Z",
   "source": "Wahyu S",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -12059,10 +12059,10 @@
     }
   },
   "dateSelector": "12/19/2026",
-  "shiftSelector": "MS",
+  "shiftSelector": "AS",
   "productionDateSerial": 46375,
   "productionDateText": "12/19/2026",
-  "shiftSet": "MS",
+  "shiftSet": "AS",
   "shifts": {
     "MS": {
       "cm3": [
