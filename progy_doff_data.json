@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:57:24.984Z",
+  "updatedAt": "2026-12-19T23:02:24.593Z",
   "source": "Eko BY",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -12455,10 +12455,10 @@
     }
   },
   "dateSelector": "12/20/2026",
-  "shiftSelector": "NS",
+  "shiftSelector": "MS",
   "productionDateSerial": 46376,
   "productionDateText": "12/20/2026",
-  "shiftSet": "NS",
+  "shiftSet": "MS",
   "shifts": {
     "MS": {
       "cm3": [],
