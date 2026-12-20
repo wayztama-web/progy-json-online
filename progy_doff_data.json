@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:13:01.742Z",
+  "updatedAt": "2026-12-20T12:18:00.294Z",
   "source": "Wirawan",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -3103,7 +3103,7 @@
             "dt_proc": "160",
             "loss": "",
             "pct_loss": "",
-            "overlap": "",
+            "overlap": "330",
             "ket": "",
             "status": "Plan",
             "eff": "0.0%"
@@ -3175,6 +3175,28 @@
             "eff": "0.0%"
           },
           {
+            "key": "20261219-AS-L 1-PLAN",
+            "date": "12/19/2026",
+            "shift": "AS",
+            "cluster": "CM6",
+            "group": "TBR L",
+            "mc": "L 1",
+            "jenis": "GF",
+            "plan": "16:00",
+            "doff": "15:00",
+            "start": "22:00",
+            "code": "GF",
+            "std": "35.8",
+            "dt_mc": "420",
+            "dt_proc": "420",
+            "loss": "-384.2",
+            "pct_loss": "-80.0%",
+            "overlap": "395",
+            "ket": "",
+            "status": "Plan",
+            "eff": "-1073.7%"
+          },
+          {
             "key": "20261219-AS-Delta 9-PLAN",
             "date": "12/19/2026",
             "shift": "AS",
@@ -3195,28 +3217,6 @@
             "ket": "",
             "status": "Plan",
             "eff": "100.0%"
-          },
-          {
-            "key": "20261219-AS-L 1-PLAN",
-            "date": "12/19/2026",
-            "shift": "AS",
-            "cluster": "CM6",
-            "group": "TBR L",
-            "mc": "L 1",
-            "jenis": "GF",
-            "plan": "16:00",
-            "doff": "15:00",
-            "start": "",
-            "code": "GF",
-            "std": "35.8",
-            "dt_mc": "540",
-            "dt_proc": "540",
-            "loss": "-504.2",
-            "pct_loss": "-105.0%",
-            "overlap": "395",
-            "ket": "",
-            "status": "Plan",
-            "eff": "-1409.0%"
           }
         ]
       },
