@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:09:02.835Z",
+  "updatedAt": "2026-12-21T11:14:03.806Z",
   "source": "Wirawan",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -1021,6 +1021,28 @@
             "eff": "-3876.4%"
           },
           {
+            "key": "20261221-AS-L 8-PLAN",
+            "date": "12/21/2026",
+            "shift": "AS",
+            "cluster": "CM6",
+            "group": "TBR L",
+            "mc": "L 8",
+            "jenis": "GF",
+            "plan": "",
+            "doff": "15:50",
+            "start": "16:30",
+            "code": "GF",
+            "std": "35.8",
+            "dt_mc": "40",
+            "dt_proc": "40",
+            "loss": "-4.2",
+            "pct_loss": "-0.9%",
+            "overlap": "",
+            "ket": "",
+            "status": "Plan",
+            "eff": "-11.8%"
+          },
+          {
             "key": "20261221-AS-L 7-PLAN",
             "date": "12/21/2026",
             "shift": "AS",
@@ -1079,12 +1101,12 @@
             "std": "35.8",
             "dt_mc": "",
             "dt_proc": "",
-            "loss": "35.8",
-            "pct_loss": "7.5%",
+            "loss": "",
+            "pct_loss": "",
             "overlap": "",
             "ket": "",
             "status": "Plan",
-            "eff": "100.0%"
+            "eff": "0.0%"
           },
           {
             "key": "20261221-AS-L 12-PLAN",
@@ -1129,28 +1151,6 @@
             "ket": "",
             "status": "Plan",
             "eff": "0.0%"
-          },
-          {
-            "key": "20261221-AS-L 8-PLAN",
-            "date": "12/21/2026",
-            "shift": "AS",
-            "cluster": "CM6",
-            "group": "TBR L",
-            "mc": "L 8",
-            "jenis": "GF",
-            "plan": "",
-            "doff": "",
-            "start": "",
-            "code": "SCR",
-            "std": "35.8",
-            "dt_mc": "",
-            "dt_proc": "",
-            "loss": "",
-            "pct_loss": "",
-            "overlap": "",
-            "ket": "",
-            "status": "Plan",
-            "eff": ""
           }
         ]
       },
@@ -14235,6 +14235,28 @@
           "eff": "-3876.4%"
         },
         {
+          "key": "20261221-AS-L 8-PLAN",
+          "date": "12/21/2026",
+          "shift": "AS",
+          "cluster": "CM6",
+          "group": "TBR L",
+          "mc": "L 8",
+          "jenis": "GF",
+          "plan": "",
+          "doff": "15:50",
+          "start": "16:30",
+          "code": "GF",
+          "std": "35.8",
+          "dt_mc": "40",
+          "dt_proc": "40",
+          "loss": "-4.2",
+          "pct_loss": "-0.9%",
+          "overlap": "",
+          "ket": "",
+          "status": "Plan",
+          "eff": "-11.8%"
+        },
+        {
           "key": "20261221-AS-L 7-PLAN",
           "date": "12/21/2026",
           "shift": "AS",
@@ -14293,12 +14315,12 @@
           "std": "35.8",
           "dt_mc": "",
           "dt_proc": "",
-          "loss": "35.8",
-          "pct_loss": "7.5%",
+          "loss": "",
+          "pct_loss": "",
           "overlap": "",
           "ket": "",
           "status": "Plan",
-          "eff": "100.0%"
+          "eff": "0.0%"
         },
         {
           "key": "20261221-AS-L 12-PLAN",
@@ -14343,28 +14365,6 @@
           "ket": "",
           "status": "Plan",
           "eff": "0.0%"
-        },
-        {
-          "key": "20261221-AS-L 8-PLAN",
-          "date": "12/21/2026",
-          "shift": "AS",
-          "cluster": "CM6",
-          "group": "TBR L",
-          "mc": "L 8",
-          "jenis": "GF",
-          "plan": "",
-          "doff": "",
-          "start": "",
-          "code": "SCR",
-          "std": "35.8",
-          "dt_mc": "",
-          "dt_proc": "",
-          "loss": "",
-          "pct_loss": "",
-          "overlap": "",
-          "ket": "",
-          "status": "Plan",
-          "eff": ""
         }
       ]
     },
@@ -15961,6 +15961,28 @@
       "eff": "-3876.4%"
     },
     {
+      "key": "20261221-AS-L 8-PLAN",
+      "date": "12/21/2026",
+      "shift": "AS",
+      "cluster": "CM6",
+      "group": "TBR L",
+      "mc": "L 8",
+      "jenis": "GF",
+      "plan": "",
+      "doff": "15:50",
+      "start": "16:30",
+      "code": "GF",
+      "std": "35.8",
+      "dt_mc": "40",
+      "dt_proc": "40",
+      "loss": "-4.2",
+      "pct_loss": "-0.9%",
+      "overlap": "",
+      "ket": "",
+      "status": "Plan",
+      "eff": "-11.8%"
+    },
+    {
       "key": "20261221-AS-L 7-PLAN",
       "date": "12/21/2026",
       "shift": "AS",
@@ -16019,12 +16041,12 @@
       "std": "35.8",
       "dt_mc": "",
       "dt_proc": "",
-      "loss": "35.8",
-      "pct_loss": "7.5%",
+      "loss": "",
+      "pct_loss": "",
       "overlap": "",
       "ket": "",
       "status": "Plan",
-      "eff": "100.0%"
+      "eff": "0.0%"
     },
     {
       "key": "20261221-AS-L 12-PLAN",
@@ -16069,28 +16091,6 @@
       "ket": "",
       "status": "Plan",
       "eff": "0.0%"
-    },
-    {
-      "key": "20261221-AS-L 8-PLAN",
-      "date": "12/21/2026",
-      "shift": "AS",
-      "cluster": "CM6",
-      "group": "TBR L",
-      "mc": "L 8",
-      "jenis": "GF",
-      "plan": "",
-      "doff": "",
-      "start": "",
-      "code": "SCR",
-      "std": "35.8",
-      "dt_mc": "",
-      "dt_proc": "",
-      "loss": "",
-      "pct_loss": "",
-      "overlap": "",
-      "ket": "",
-      "status": "Plan",
-      "eff": ""
     },
     {
       "key": "20261221-NS-Heli 4-PLAN",
