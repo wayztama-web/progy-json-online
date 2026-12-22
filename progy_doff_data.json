@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:01:11.211Z",
+  "updatedAt": "2026-12-22T14:05:39.291Z",
   "source": "Eko BY",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -1257,7 +1257,7 @@
             "dt_proc": "100",
             "loss": "-64.2",
             "pct_loss": "-13.4%",
-            "overlap": "",
+            "overlap": "205",
             "ket": "",
             "status": "Plan",
             "eff": "-179.4%"
@@ -1294,17 +1294,17 @@
             "jenis": "GF",
             "plan": "17:20",
             "doff": "19:15",
-            "start": "",
+            "start": "20:55",
             "code": "GF",
             "std": "35.78571429",
-            "dt_mc": "285",
-            "dt_proc": "285",
-            "loss": "-249.2",
-            "pct_loss": "-51.9%",
+            "dt_mc": "100",
+            "dt_proc": "100",
+            "loss": "-64.2",
+            "pct_loss": "-13.4%",
             "overlap": "",
             "ket": "",
             "status": "Plan",
-            "eff": "-696.4%"
+            "eff": "-179.4%"
           }
         ]
       },
@@ -14493,7 +14493,7 @@
           "dt_proc": "100",
           "loss": "-64.2",
           "pct_loss": "-13.4%",
-          "overlap": "",
+          "overlap": "205",
           "ket": "",
           "status": "Plan",
           "eff": "-179.4%"
@@ -14530,17 +14530,17 @@
           "jenis": "GF",
           "plan": "17:20",
           "doff": "19:15",
-          "start": "",
+          "start": "20:55",
           "code": "GF",
           "std": "35.78571429",
-          "dt_mc": "285",
-          "dt_proc": "285",
-          "loss": "-249.2",
-          "pct_loss": "-51.9%",
+          "dt_mc": "100",
+          "dt_proc": "100",
+          "loss": "-64.2",
+          "pct_loss": "-13.4%",
           "overlap": "",
           "ket": "",
           "status": "Plan",
-          "eff": "-696.4%"
+          "eff": "-179.4%"
         }
       ]
     },
@@ -16329,7 +16329,7 @@
       "dt_proc": "100",
       "loss": "-64.2",
       "pct_loss": "-13.4%",
-      "overlap": "",
+      "overlap": "205",
       "ket": "",
       "status": "Plan",
       "eff": "-179.4%"
@@ -16366,17 +16366,17 @@
       "jenis": "GF",
       "plan": "17:20",
       "doff": "19:15",
-      "start": "",
+      "start": "20:55",
       "code": "GF",
       "std": "35.78571429",
-      "dt_mc": "285",
-      "dt_proc": "285",
-      "loss": "-249.2",
-      "pct_loss": "-51.9%",
+      "dt_mc": "100",
+      "dt_proc": "100",
+      "loss": "-64.2",
+      "pct_loss": "-13.4%",
       "overlap": "",
       "ket": "",
       "status": "Plan",
-      "eff": "-696.4%"
+      "eff": "-179.4%"
     },
     {
       "key": "20261222-NS-Heli 5-PLAN",
