@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T05:51:24.491Z",
+  "updatedAt": "2026-12-23T05:56:27.739Z",
   "source": "Wirawan",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -512,7 +512,7 @@
             "dt_proc": "",
             "loss": "",
             "pct_loss": "",
-            "overlap": "795",
+            "overlap": "1065",
             "ket": "",
             "status": "Plan",
             "eff": ""
@@ -1544,28 +1544,6 @@
             "eff": "22.9%"
           },
           {
-            "key": "20261222-AS-Heli 6-PLAN",
-            "date": "12/22/2026",
-            "shift": "AS",
-            "cluster": "CM3",
-            "group": "Alidra Heli",
-            "mc": "Heli 6",
-            "jenis": "GF",
-            "plan": "14:00",
-            "doff": "14:00",
-            "start": "17:30",
-            "code": "L",
-            "std": "97.3",
-            "dt_mc": "210",
-            "dt_proc": "",
-            "loss": "",
-            "pct_loss": "",
-            "overlap": "425",
-            "ket": "",
-            "status": "Plan",
-            "eff": ""
-          },
-          {
             "key": "20261222-AS-Heli 4-PLAN",
             "date": "12/22/2026",
             "shift": "AS",
@@ -1608,6 +1586,28 @@
             "ket": "",
             "status": "Plan",
             "eff": "-264.7%"
+          },
+          {
+            "key": "20261222-AS-Heli 6-PLAN",
+            "date": "12/22/2026",
+            "shift": "AS",
+            "cluster": "CM3",
+            "group": "Alidra Heli",
+            "mc": "Heli 6",
+            "jenis": "GF",
+            "plan": "14:00",
+            "doff": "14:00",
+            "start": "22:00",
+            "code": "L",
+            "std": "97.3",
+            "dt_mc": "480",
+            "dt_proc": "",
+            "loss": "",
+            "pct_loss": "",
+            "overlap": "425",
+            "ket": "",
+            "status": "Plan",
+            "eff": ""
           },
           {
             "key": "20261222-AS-DT 12-PLAN",
@@ -12603,7 +12603,7 @@
           "dt_proc": "",
           "loss": "",
           "pct_loss": "",
-          "overlap": "795",
+          "overlap": "1065",
           "ket": "",
           "status": "Plan",
           "eff": ""
@@ -13445,7 +13445,7 @@
       "dt_proc": "",
       "loss": "",
       "pct_loss": "",
-      "overlap": "795",
+      "overlap": "1065",
       "ket": "",
       "status": "Plan",
       "eff": ""
