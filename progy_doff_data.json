@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T06:01:22.445Z",
+  "updatedAt": "2026-12-23T06:06:21.525Z",
   "source": "Wirawan",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -1522,28 +1522,6 @@
       "AS": {
         "cm3": [
           {
-            "key": "20261222-AS-Heli 1-PLAN",
-            "date": "12/22/2026",
-            "shift": "AS",
-            "cluster": "CM3",
-            "group": "Alidra Heli",
-            "mc": "Heli 1",
-            "jenis": "GF",
-            "plan": "14:45",
-            "doff": "14:45",
-            "start": "16:00",
-            "code": "GF",
-            "std": "97.3",
-            "dt_mc": "75",
-            "dt_proc": "75",
-            "loss": "22.3",
-            "pct_loss": "4.7%",
-            "overlap": "",
-            "ket": "",
-            "status": "Plan",
-            "eff": "22.9%"
-          },
-          {
             "key": "20261222-AS-Heli 4-PLAN",
             "date": "12/22/2026",
             "shift": "AS",
@@ -1560,7 +1538,7 @@
             "dt_proc": "40",
             "loss": "-22.2",
             "pct_loss": "-4.6%",
-            "overlap": "",
+            "overlap": "180",
             "ket": "",
             "status": "Plan",
             "eff": "-125.0%"
@@ -1605,6 +1583,28 @@
             "loss": "",
             "pct_loss": "",
             "overlap": "425",
+            "ket": "",
+            "status": "Plan",
+            "eff": ""
+          },
+          {
+            "key": "20261222-AS-Heli 1-PLAN",
+            "date": "12/22/2026",
+            "shift": "AS",
+            "cluster": "CM3",
+            "group": "Alidra Heli",
+            "mc": "Heli 1",
+            "jenis": "GF",
+            "plan": "14:45",
+            "doff": "14:45",
+            "start": "22:00",
+            "code": "L",
+            "std": "97.3",
+            "dt_mc": "435",
+            "dt_proc": "",
+            "loss": "",
+            "pct_loss": "",
+            "overlap": "",
             "ket": "",
             "status": "Plan",
             "eff": ""
