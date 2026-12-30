@@ -1,24 +1,38 @@
 {
-  "updatedAt": "2026-12-30T14:59:28.483Z",
-  "source": "Wahyu S",
+  "updatedAt": "2026-12-30T15:04:31.535Z",
+  "source": "Wirawan",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
-  "si": "Wahyu S",
+  "si": "Wirawan",
   "siCell": "BV5",
-  "siValue": "Wahyu S",
+  "siValue": "Wirawan",
   "siReadMode": "BV5 read before date and shift history update",
   "historyDays": 7,
-  "latestDate": "2026-12-30",
+  "latestDate": "2026-12-31",
   "availableDates": [
+    "2026-12-31",
     "2026-12-30",
     "2026-12-29",
     "2026-12-28",
     "2026-12-27",
     "2026-12-26",
-    "2026-12-25",
-    "2026-12-24"
+    "2026-12-25"
   ],
   "dates": {
+    "2026-12-31": {
+      "MS": {
+        "cm3": [],
+        "cm6": []
+      },
+      "AS": {
+        "cm3": [],
+        "cm6": []
+      },
+      "NS": {
+        "cm3": [],
+        "cm6": []
+      }
+    },
     "2026-12-30": {
       "MS": {
         "cm3": [],
@@ -102,116 +116,13 @@
         "cm3": [],
         "cm6": []
       }
-    },
-    "2026-12-24": {
-      "MS": {
-        "cm3": [],
-        "cm6": []
-      },
-      "AS": {
-        "cm3": [],
-        "cm6": []
-      },
-      "NS": {
-        "cm3": [
-          {
-            "key": "20261224-NS-Heli 6-PLAN",
-            "date": "12/24/2026",
-            "shift": "NS",
-            "cluster": "CM3",
-            "group": "Alidra Heli",
-            "mc": "Heli 6",
-            "jenis": "GF",
-            "plan": "22:00",
-            "doff": "22:00",
-            "start": "11:25",
-            "code": "L",
-            "std": "97.3",
-            "dt_mc": "-635",
-            "dt_proc": "",
-            "loss": "",
-            "pct_loss": "",
-            "overlap": "",
-            "ket": "",
-            "status": "Plan",
-            "eff": ""
-          },
-          {
-            "key": "20261224-NS-Heli 1-PLAN",
-            "date": "12/24/2026",
-            "shift": "NS",
-            "cluster": "CM3",
-            "group": "Alidra Heli",
-            "mc": "Heli 1",
-            "jenis": "GF",
-            "plan": "22:00",
-            "doff": "22:00",
-            "start": "13:00",
-            "code": "L",
-            "std": "97.3",
-            "dt_mc": "-540",
-            "dt_proc": "",
-            "loss": "",
-            "pct_loss": "",
-            "overlap": "",
-            "ket": "",
-            "status": "Plan",
-            "eff": ""
-          },
-          {
-            "key": "20261224-NS-DT 10-PLAN",
-            "date": "12/24/2026",
-            "shift": "NS",
-            "cluster": "CM3",
-            "group": "DT New",
-            "mc": "DT 10",
-            "jenis": "GF",
-            "plan": "22:00",
-            "doff": "22:00",
-            "start": "06:45",
-            "code": "L",
-            "std": "82.7",
-            "dt_mc": "-915",
-            "dt_proc": "",
-            "loss": "",
-            "pct_loss": "",
-            "overlap": "",
-            "ket": "",
-            "status": "Plan",
-            "eff": ""
-          },
-          {
-            "key": "20261224-NS-DT 11-PLAN",
-            "date": "12/24/2026",
-            "shift": "NS",
-            "cluster": "CM3",
-            "group": "DT New",
-            "mc": "DT 11",
-            "jenis": "D",
-            "plan": "22:00",
-            "doff": "22:00",
-            "start": "11:30",
-            "code": "L",
-            "std": "13.5",
-            "dt_mc": "-630",
-            "dt_proc": "",
-            "loss": "",
-            "pct_loss": "",
-            "overlap": "",
-            "ket": "",
-            "status": "Plan",
-            "eff": ""
-          }
-        ],
-        "cm6": []
-      }
     }
   },
-  "dateSelector": "12/30/2026",
-  "shiftSelector": "AS",
-  "productionDateSerial": 46386,
-  "productionDateText": "12/30/2026",
-  "shiftSet": "AS",
+  "dateSelector": "12/31/2026",
+  "shiftSelector": "NS",
+  "productionDateSerial": 46387,
+  "productionDateText": "12/31/2026",
+  "shiftSet": "NS",
   "shifts": {
     "MS": {
       "cm3": [],
