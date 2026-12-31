@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:55:31.556Z",
+  "updatedAt": "2026-12-31T15:01:03.654Z",
   "source": "Wahyu S",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -8,17 +8,31 @@
   "siValue": "Wahyu S",
   "siReadMode": "BV5 read before date and shift history update",
   "historyDays": 7,
-  "latestDate": "2026-12-31",
+  "latestDate": "2027-01-01",
   "availableDates": [
+    "2027-01-01",
     "2026-12-31",
     "2026-12-30",
     "2026-12-29",
     "2026-12-28",
     "2026-12-27",
-    "2026-12-26",
-    "2026-12-25"
+    "2026-12-26"
   ],
   "dates": {
+    "2027-01-01": {
+      "MS": {
+        "cm3": [],
+        "cm6": []
+      },
+      "AS": {
+        "cm3": [],
+        "cm6": []
+      },
+      "NS": {
+        "cm3": [],
+        "cm6": []
+      }
+    },
     "2026-12-31": {
       "MS": {
         "cm3": [],
@@ -102,27 +116,13 @@
         "cm3": [],
         "cm6": []
       }
-    },
-    "2026-12-25": {
-      "MS": {
-        "cm3": [],
-        "cm6": []
-      },
-      "AS": {
-        "cm3": [],
-        "cm6": []
-      },
-      "NS": {
-        "cm3": [],
-        "cm6": []
-      }
     }
   },
-  "dateSelector": "12/31/2026",
-  "shiftSelector": "AS",
-  "productionDateSerial": 46387,
-  "productionDateText": "12/31/2026",
-  "shiftSet": "AS",
+  "dateSelector": "1/1/2027",
+  "shiftSelector": "NS",
+  "productionDateSerial": 46388,
+  "productionDateText": "1/1/2027",
+  "shiftSet": "NS",
   "shifts": {
     "MS": {
       "cm3": [],
