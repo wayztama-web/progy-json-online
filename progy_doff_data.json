@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:16:56.310Z",
+  "updatedAt": "2027-01-01T22:21:56.085Z",
   "source": "Wirawan",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -29,7 +29,52 @@
         "cm6": []
       },
       "NS": {
-        "cm3": [],
+        "cm3": [
+          {
+            "key": "20270102-NS-DT 8-PLAN",
+            "date": "1/2/2027",
+            "shift": "NS",
+            "cluster": "CM3",
+            "group": "DT New",
+            "mc": "DT 8",
+            "jenis": "D",
+            "plan": "22:00",
+            "doff": "22:00",
+            "start": "23:00",
+            "code": "L",
+            "std": "13.5",
+            "dt_mc": "60",
+            "dt_proc": "",
+            "loss": "",
+            "pct_loss": "",
+            "overlap": "",
+            "ket": "",
+            "status": "Plan",
+            "eff": ""
+          },
+          {
+            "key": "20270102-NS-DT 10-PLAN",
+            "date": "1/2/2027",
+            "shift": "NS",
+            "cluster": "CM3",
+            "group": "DT New",
+            "mc": "DT 10",
+            "jenis": "D",
+            "plan": "22:00",
+            "doff": "22:00",
+            "start": "23:15",
+            "code": "L",
+            "std": "13.5",
+            "dt_mc": "75",
+            "dt_proc": "",
+            "loss": "",
+            "pct_loss": "",
+            "overlap": "",
+            "ket": "",
+            "status": "Plan",
+            "eff": ""
+          }
+        ],
         "cm6": []
       }
     },
@@ -133,9 +178,99 @@
       "cm6": []
     },
     "NS": {
-      "cm3": [],
+      "cm3": [
+        {
+          "key": "20270102-NS-DT 8-PLAN",
+          "date": "1/2/2027",
+          "shift": "NS",
+          "cluster": "CM3",
+          "group": "DT New",
+          "mc": "DT 8",
+          "jenis": "D",
+          "plan": "22:00",
+          "doff": "22:00",
+          "start": "23:00",
+          "code": "L",
+          "std": "13.5",
+          "dt_mc": "60",
+          "dt_proc": "",
+          "loss": "",
+          "pct_loss": "",
+          "overlap": "",
+          "ket": "",
+          "status": "Plan",
+          "eff": ""
+        },
+        {
+          "key": "20270102-NS-DT 10-PLAN",
+          "date": "1/2/2027",
+          "shift": "NS",
+          "cluster": "CM3",
+          "group": "DT New",
+          "mc": "DT 10",
+          "jenis": "D",
+          "plan": "22:00",
+          "doff": "22:00",
+          "start": "23:15",
+          "code": "L",
+          "std": "13.5",
+          "dt_mc": "75",
+          "dt_proc": "",
+          "loss": "",
+          "pct_loss": "",
+          "overlap": "",
+          "ket": "",
+          "status": "Plan",
+          "eff": ""
+        }
+      ],
       "cm6": []
     }
   },
-  "rows": []
+  "rows": [
+    {
+      "key": "20270102-NS-DT 8-PLAN",
+      "date": "1/2/2027",
+      "shift": "NS",
+      "cluster": "CM3",
+      "group": "DT New",
+      "mc": "DT 8",
+      "jenis": "D",
+      "plan": "22:00",
+      "doff": "22:00",
+      "start": "23:00",
+      "code": "L",
+      "std": "13.5",
+      "dt_mc": "60",
+      "dt_proc": "",
+      "loss": "",
+      "pct_loss": "",
+      "overlap": "",
+      "ket": "",
+      "status": "Plan",
+      "eff": ""
+    },
+    {
+      "key": "20270102-NS-DT 10-PLAN",
+      "date": "1/2/2027",
+      "shift": "NS",
+      "cluster": "CM3",
+      "group": "DT New",
+      "mc": "DT 10",
+      "jenis": "D",
+      "plan": "22:00",
+      "doff": "22:00",
+      "start": "23:15",
+      "code": "L",
+      "std": "13.5",
+      "dt_mc": "75",
+      "dt_proc": "",
+      "loss": "",
+      "pct_loss": "",
+      "overlap": "",
+      "ket": "",
+      "status": "Plan",
+      "eff": ""
+    }
+  ]
 }
