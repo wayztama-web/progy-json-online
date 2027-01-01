@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:06:57.107Z",
+  "updatedAt": "2027-01-01T23:12:00.990Z",
   "source": "Eko BY",
   "dataSource": "Dashboard",
   "workbook": "Doff Management rev.1.xlsx",
@@ -21,7 +21,52 @@
   "dates": {
     "2027-01-02": {
       "MS": {
-        "cm3": [],
+        "cm3": [
+          {
+            "key": "20270102-MS-DT 8-PLAN",
+            "date": "1/2/2027",
+            "shift": "MS",
+            "cluster": "CM3",
+            "group": "DT New",
+            "mc": "DT 8",
+            "jenis": "GF",
+            "plan": "09:40",
+            "doff": "",
+            "start": "",
+            "code": "",
+            "std": "82.7",
+            "dt_mc": "",
+            "dt_proc": "",
+            "loss": "82.7",
+            "pct_loss": "17.2%",
+            "overlap": "",
+            "ket": "",
+            "status": "Plan",
+            "eff": "100.0%"
+          },
+          {
+            "key": "20270102-MS-DT 9-PLAN",
+            "date": "1/2/2027",
+            "shift": "MS",
+            "cluster": "CM3",
+            "group": "DT New",
+            "mc": "DT 9",
+            "jenis": "D",
+            "plan": "11:50",
+            "doff": "",
+            "start": "",
+            "code": "",
+            "std": "13.5",
+            "dt_mc": "",
+            "dt_proc": "",
+            "loss": "13.5",
+            "pct_loss": "2.8%",
+            "overlap": "",
+            "ket": "",
+            "status": "Plan",
+            "eff": "100.0%"
+          }
+        ],
         "cm6": []
       },
       "AS": {
@@ -215,7 +260,52 @@
   "shiftSet": "MS",
   "shifts": {
     "MS": {
-      "cm3": [],
+      "cm3": [
+        {
+          "key": "20270102-MS-DT 8-PLAN",
+          "date": "1/2/2027",
+          "shift": "MS",
+          "cluster": "CM3",
+          "group": "DT New",
+          "mc": "DT 8",
+          "jenis": "GF",
+          "plan": "09:40",
+          "doff": "",
+          "start": "",
+          "code": "",
+          "std": "82.7",
+          "dt_mc": "",
+          "dt_proc": "",
+          "loss": "82.7",
+          "pct_loss": "17.2%",
+          "overlap": "",
+          "ket": "",
+          "status": "Plan",
+          "eff": "100.0%"
+        },
+        {
+          "key": "20270102-MS-DT 9-PLAN",
+          "date": "1/2/2027",
+          "shift": "MS",
+          "cluster": "CM3",
+          "group": "DT New",
+          "mc": "DT 9",
+          "jenis": "D",
+          "plan": "11:50",
+          "doff": "",
+          "start": "",
+          "code": "",
+          "std": "13.5",
+          "dt_mc": "",
+          "dt_proc": "",
+          "loss": "13.5",
+          "pct_loss": "2.8%",
+          "overlap": "",
+          "ket": "",
+          "status": "Plan",
+          "eff": "100.0%"
+        }
+      ],
       "cm6": []
     },
     "AS": {
@@ -318,6 +408,50 @@
     }
   },
   "rows": [
+    {
+      "key": "20270102-MS-DT 8-PLAN",
+      "date": "1/2/2027",
+      "shift": "MS",
+      "cluster": "CM3",
+      "group": "DT New",
+      "mc": "DT 8",
+      "jenis": "GF",
+      "plan": "09:40",
+      "doff": "",
+      "start": "",
+      "code": "",
+      "std": "82.7",
+      "dt_mc": "",
+      "dt_proc": "",
+      "loss": "82.7",
+      "pct_loss": "17.2%",
+      "overlap": "",
+      "ket": "",
+      "status": "Plan",
+      "eff": "100.0%"
+    },
+    {
+      "key": "20270102-MS-DT 9-PLAN",
+      "date": "1/2/2027",
+      "shift": "MS",
+      "cluster": "CM3",
+      "group": "DT New",
+      "mc": "DT 9",
+      "jenis": "D",
+      "plan": "11:50",
+      "doff": "",
+      "start": "",
+      "code": "",
+      "std": "13.5",
+      "dt_mc": "",
+      "dt_proc": "",
+      "loss": "13.5",
+      "pct_loss": "2.8%",
+      "overlap": "",
+      "ket": "",
+      "status": "Plan",
+      "eff": "100.0%"
+    },
     {
       "key": "20270102-AS-Heli 3-PLAN",
       "date": "1/2/2027",
